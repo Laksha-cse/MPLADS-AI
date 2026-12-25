@@ -1,0 +1,50 @@
+{
+  "overall_status": "PASSED",
+  "all_checks_passed": true,
+  "checks": {
+    "no_negative_sanction_amounts": true,
+    "no_negative_expenditure_amounts": true,
+    "no_division_by_zero": true,
+    "no_missing_expenditure_converted_to_zero": true,
+    "no_duplicate_work_records": true,
+    "no_duplicate_transaction_ids": true,
+    "cost_overrun_cases_equal_zero": true,
+    "micro_amount_records_verified": true,
+    "peer_groups_meet_sample_size_rules": true,
+    "zero_fabricated_fraud_labels": true,
+    "raw_csv_files_untouched": true
+  },
+  "audit_details": {
+    "negative_amounts_found": {
+      "sanction": 0,
+      "work_expenditure": 0,
+      "tx_disbursed": 0
+    },
+    "infinite_ratios_found": 0,
+    "unimputed_missing_expenditures_preserved": 14896,
+    "works_row_count": 25041,
+    "transactions_row_count": 15000,
+    "cost_overrun_count_expenditure": 0,
+    "cost_overrun_count_completion": 0,
+    "cost_overrun_verified_statement": "No observed expenditure-over-sanction cases were found in the available snapshot.",
+    "micro_amount_tx_count": 4,
+    "micro_amount_tx_values": [
+      1.0,
+      58.0,
+      60.0,
+      77.0
+    ],
+    "peer_groups_evaluated_count": 68,
+    "forbidden_terms_found": [],
+    "raw_csv_files_checked": [
+      "Expenditure on Completed and On-going Works as on Date (Lok Sabha).csv",
+      "Expenditure on Completed and On-going Works as on Date (Rajya Sabha).csv",
+      "Works Completed (Lok Sabha).csv",
+      "Works Completed (Rajya Sabha).csv",
+      "Works Recommended (Lok Sabha).csv",
+      "Works Recommended (Rajya Sabha).csv",
+      "Works Sanctioned (Lok Sabha).csv",
+      "Works Sanctioned (Rajya Sabha).csv"
+    ]
+  }
+}

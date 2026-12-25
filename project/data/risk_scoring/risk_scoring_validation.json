@@ -1,0 +1,44 @@
+{
+  "overall_status": "PASSED",
+  "all_checks_passed": true,
+  "checks": {
+    "exactly_25041_rows": true,
+    "no_duplicate_work_entities": true,
+    "all_works_trace_to_master": true,
+    "score_within_0_to_100_range": true,
+    "no_negative_scores": true,
+    "risk_tiers_mutually_exclusive": true,
+    "tier_counts_sum_to_25041": true,
+    "missing_data_does_not_inflate_risk": true,
+    "benford_signal_contributes_zero": true,
+    "no_fabricated_fraud_labels": true,
+    "high_critical_have_explainable_drivers": true,
+    "cross_signal_escalation_explainable": true,
+    "evidence_coverage_separate_from_score": true,
+    "previous_phase_outputs_intact": true,
+    "raw_csv_files_untouched": true,
+    "reproducibility_confirmed": true
+  },
+  "audit_details": {
+    "total_rows": 25041,
+    "unique_entities": 25041,
+    "untraced_count": 0,
+    "min_score": 0.0,
+    "max_score": 87.29,
+    "tier_distribution": {
+      "INSUFFICIENT_EVIDENCE": 8192,
+      "MEDIUM_REVIEW": 7518,
+      "LOW_REVIEW": 6662,
+      "HIGH_REVIEW": 1883,
+      "STANDARD_REVIEW": 701,
+      "CRITICAL_REVIEW": 85
+    },
+    "tier_sum": 25041,
+    "insufficient_evidence_count": 8192,
+    "forbidden_terms_found": [],
+    "high_critical_count": 1968,
+    "cross_signal_escalated_count": 3718,
+    "coverage_risk_correlation": 0.5711,
+    "raw_files_count": 8
+  }
+}

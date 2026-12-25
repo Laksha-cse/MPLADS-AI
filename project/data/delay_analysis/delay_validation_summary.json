@@ -1,0 +1,40 @@
+{
+  "dataset_integrity": {
+    "total_master_records": 25041,
+    "surrogate_work_id_unique": true,
+    "formal_work_ids_count": 24860,
+    "unsanctioned_surrogates_count": 181
+  },
+  "boundary_and_date_checks": {
+    "negative_rec_to_sanc_count": 0,
+    "negative_sanc_to_comp_count": 0,
+    "negative_active_days_count": 0,
+    "future_completion_dates_count": 0
+  },
+  "lifecycle_consistency_checks": {
+    "completed_works_count": 9228,
+    "ongoing_works_count": 15813,
+    "ongoing_with_completed_date_count": 0,
+    "completed_with_both_dates_count": 5798,
+    "semantic_financial_fields_preserved": [
+      "recommended_amount",
+      "sanction_amount",
+      "disbursed_at_completion",
+      "total_expenditure_disbursed"
+    ],
+    "progress_mismatch_count": 137
+  },
+  "governance_guardrails": {
+    "fabricated_fraud_columns": [],
+    "guardrail_passed": true
+  },
+  "raw_csv_integrity": {
+    "raw_datasets_exist_and_intact": true
+  },
+  "triage_tier_distribution": {
+    "STANDARD_PROGRESS": 15787,
+    "CRITICAL_DELAY_REVIEW": 4332,
+    "MEDIUM_DELAY_REVIEW": 3428,
+    "HIGH_DELAY_REVIEW": 1494
+  }
+}

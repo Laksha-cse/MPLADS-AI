@@ -1,0 +1,226 @@
+{
+  "metadata_version": "1.0",
+  "reference_snapshot_date": "2026-08-27",
+  "guideline_benchmarks": {
+    "mospi_sanction_days": 75,
+    "severe_sanction_delay_days": 180,
+    "stale_payment_days": 90,
+    "micro_amount_threshold_rupees": 100.0,
+    "progress_mismatch_disbursement_ratio": 0.8
+  },
+  "lifecycle_availability_tiers": {
+    "TIER_1_PROPOSAL": "Features available at initial recommendation/proposal submission (Pre-sanction inputs)",
+    "TIER_2_SANCTION": "Features available at formal administrative sanction milestone",
+    "TIER_3_EXECUTION": "Features generated dynamically during civil execution and phased contractor disbursements",
+    "TIER_4_COMPLETION": "Outcome features generated exclusively at certified physical completion (Target variables for ML)"
+  },
+  "feature_definitions": {
+    "days_recommend_to_sanction": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "sanction_date - recommended_date (in days)",
+      "sources": [
+        "recommended_date",
+        "sanction_date"
+      ],
+      "target_task": "Administrative Delay & Bottleneck Analysis",
+      "governance_type": "Data-derived continuous duration"
+    },
+    "sanction_delay_exceeds_75d": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "1 if days_recommend_to_sanction > 75 else 0",
+      "sources": [
+        "recommended_date",
+        "sanction_date"
+      ],
+      "target_task": "Statutory Guideline Compliance Check",
+      "governance_type": "MoSPI Policy Benchmark (Subject to district verification)"
+    },
+    "sanction_delay_exceeds_180d": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "1 if days_recommend_to_sanction > 180 else 0",
+      "sources": [
+        "recommended_date",
+        "sanction_date"
+      ],
+      "target_task": "Severe Delay & Stagnation Alerting",
+      "governance_type": "Data-derived extreme outlier indicator"
+    },
+    "days_sanction_to_completion": {
+      "tier": "TIER_4_COMPLETION",
+      "formula": "completion_date - sanction_date (in days)",
+      "sources": [
+        "sanction_date",
+        "completion_date"
+      ],
+      "target_task": "Execution Duration Target Variable / Historical Benchmarking",
+      "governance_type": "Data-derived completion metric (Outcome variable)"
+    },
+    "peer_group_sanction_p90_days": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "90th percentile of days_recommend_to_sanction grouped by (work_category, state)",
+      "sources": [
+        "work_category",
+        "state",
+        "days_recommend_to_sanction"
+      ],
+      "target_task": "Non-Parametric Administrative Velocity Benchmark",
+      "governance_type": "Statistical peer distribution"
+    },
+    "peer_group_completion_p90_days": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "90th percentile of days_sanction_to_completion grouped by (work_category, state)",
+      "sources": [
+        "work_category",
+        "state",
+        "days_sanction_to_completion"
+      ],
+      "target_task": "Non-Parametric Physical Duration Benchmark",
+      "governance_type": "Statistical peer distribution"
+    },
+    "sanction_lag_peer_zscore": {
+      "tier": "TIER_2_SANCTION",
+      "formula": "(days_recommend_to_sanction - peer_mean) / peer_std",
+      "sources": [
+        "days_recommend_to_sanction",
+        "work_category",
+        "state"
+      ],
+      "target_task": "Parametric Anomaly Detection",
+      "governance_type": "Standardized peer Z-score"
+    },
+    "completion_duration_peer_zscore": {
+      "tier": "TIER_4_COMPLETION",
+      "formula": "(days_sanction_to_completion - peer_mean) / peer_std",
+      "sources": [
+        "days_sanction_to_completion",
+        "work_category",
+        "state"
+      ],
+      "target_task": "Physical Execution Velocity Outlier Detection",
+      "governance_type": "Standardized peer Z-score"
+    },
+    "stalled_in_progress_days": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "2026-08-27 - sanction_date (for uncompleted sanctioned projects)",
+      "sources": [
+        "sanction_date",
+        "is_completed",
+        "current_work_status"
+      ],
+      "target_task": "Ongoing Project Stagnation Monitoring",
+      "governance_type": "Operational monitoring duration"
+    },
+    "is_stalled_exceeds_peer_p90": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "1 if stalled_in_progress_days > peer_group_completion_p90_days else 0",
+      "sources": [
+        "stalled_in_progress_days",
+        "peer_group_completion_p90_days"
+      ],
+      "target_task": "High-Risk Stalled Project Flagging",
+      "governance_type": "Statistical peer-threshold indicator"
+    },
+    "effective_work_cost": {
+      "tier": "TIER_1_PROPOSAL",
+      "formula": "Coalesce(sanction_amount, recommended_amount, total_expenditure_disbursed, disbursed_at_completion)",
+      "sources": [
+        "sanction_amount",
+        "recommended_amount",
+        "total_expenditure_disbursed",
+        "disbursed_at_completion"
+      ],
+      "target_task": "Capital Scale Sizing & Budget Clustering",
+      "governance_type": "Hierarchical unified financial baseline"
+    },
+    "completion_disbursed_to_sanction_ratio": {
+      "tier": "TIER_4_COMPLETION",
+      "formula": "disbursed_at_completion / sanction_amount",
+      "sources": [
+        "disbursed_at_completion",
+        "sanction_amount"
+      ],
+      "target_task": "Budget Utilization Profile at Completion",
+      "governance_type": "Data-derived financial ratio"
+    },
+    "completion_remaining_unspent_amount": {
+      "tier": "TIER_4_COMPLETION",
+      "formula": "sanction_amount - disbursed_at_completion",
+      "sources": [
+        "sanction_amount",
+        "disbursed_at_completion"
+      ],
+      "target_task": "Fiscal Savings and Unspent Fund Tracking",
+      "governance_type": "Data-derived monetary difference"
+    },
+    "expenditure_to_sanction_ratio": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "total_expenditure_disbursed / sanction_amount",
+      "sources": [
+        "total_expenditure_disbursed",
+        "sanction_amount"
+      ],
+      "target_task": "In-Progress Disbursement Velocity Monitoring",
+      "governance_type": "Data-derived financial ratio"
+    },
+    "expenditure_to_progress_mismatch_flag": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "1 if status in ['Physical Inspection', 'Vendor Identification', 'Work partially Completed'] and expenditure_to_sanction_ratio >= 0.80 else 0",
+      "sources": [
+        "current_work_status",
+        "expenditure_to_sanction_ratio"
+      ],
+      "target_task": "Financial-Physical Progress Mismatch Anomaly",
+      "governance_type": "Audit triage alert (Priority review)"
+    },
+    "is_trust_society": {
+      "tier": "TIER_1_PROPOSAL",
+      "formula": "1 if work_category == 'Trust and Society' else 0",
+      "sources": [
+        "work_category"
+      ],
+      "target_task": "Statutory Annual Ceiling Compliance Verification",
+      "governance_type": "Authoritative MoSPI Guideline Check"
+    },
+    "is_micro_amount_entry": {
+      "tier": "TIER_1_PROPOSAL",
+      "formula": "1 if effective_work_cost <= 100.0 else 0",
+      "sources": [
+        "effective_work_cost"
+      ],
+      "target_task": "Portal Testing / Nominal Entry Filtering",
+      "governance_type": "Data quality flag"
+    },
+    "vendor_district_market_share": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "vendor_disbursements_in_district / total_district_disbursements",
+      "sources": [
+        "fund_disbursed_amount",
+        "district",
+        "vendor_name"
+      ],
+      "target_task": "Procurement Monopoly / Concentration Anomaly Detection",
+      "governance_type": "Statistical market share fraction"
+    },
+    "vendor_herfindahl_index": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "Sum of (vendor_share_pct)^2 across all vendors in district IDA",
+      "sources": [
+        "fund_disbursed_amount",
+        "raw_ida",
+        "vendor_name"
+      ],
+      "target_task": "District-Level Procurement Concentration Index",
+      "governance_type": "Standard Economic Concentration Index (0 to 10,000)"
+    },
+    "is_stale_inprogress_payment": {
+      "tier": "TIER_3_EXECUTION",
+      "formula": "1 if payment_status == 'Payment In-Progress' and (2026-08-27 - expenditure_date) > 90 days else 0",
+      "sources": [
+        "payment_status",
+        "expenditure_date"
+      ],
+      "target_task": "Stalled Payment Voucher / Settlement Failure Detection",
+      "governance_type": "Operational banking settlement benchmark"
+    }
+  }
+}

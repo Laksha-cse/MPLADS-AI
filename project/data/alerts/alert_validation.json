@@ -1,0 +1,129 @@
+{
+  "timestamp": "2026-10-07T22:45:06.797362",
+  "total_checks": 20,
+  "passed_checks": 20,
+  "failed_checks": 0,
+  "status": "ALL_CHECKS_PASSED",
+  "checks": [
+    {
+      "check_id": 1,
+      "name": "Every alert references a valid work_id",
+      "passed": true,
+      "details": "100% of 16,849 unique alert works exist in Phase 3F scored census (0 invalid IDs)."
+    },
+    {
+      "check_id": 2,
+      "name": "No alert references a nonexistent work",
+      "passed": true,
+      "details": "All alert works traced to physical clean works master or validated proposal surrogates (0 orphaned records)."
+    },
+    {
+      "check_id": 3,
+      "name": "No duplicate alert IDs",
+      "passed": true,
+      "details": "Master alert table contains 16,849 strictly unique alert IDs (0 duplicates)."
+    },
+    {
+      "check_id": 4,
+      "name": "Alert severity values are from controlled vocabulary",
+      "passed": true,
+      "details": "All severities conform to ['CRITICAL_ALERT', 'HIGH_ALERT', 'MEDIUM_ALERT', 'LOW_ALERT', 'INFORMATIONAL']. Discovered invalid: []."
+    },
+    {
+      "check_id": 5,
+      "name": "Alert types are from controlled vocabulary",
+      "passed": true,
+      "details": "All alert types conform to ['MULTI_SIGNAL_ALERT', 'DELAY_ALERT', 'FINANCIAL_ALERT', 'SIMILAR_WORK_ALERT', 'GENERAL_ANOMALY_ALERT', 'INFORMATIONAL']. Discovered invalid: []."
+    },
+    {
+      "check_id": 6,
+      "name": "Every HIGH/CRITICAL alert has human-readable explanation",
+      "passed": true,
+      "details": "100% of 1,968 HIGH/CRITICAL alerts possess non-empty summary, why_flagged, and evidence explanations."
+    },
+    {
+      "check_id": 7,
+      "name": "Every actionable alert has at least one evidence source",
+      "passed": true,
+      "details": "100% of 16,148 actionable alerts possess traceable records in alert_evidence.csv (0 missing)."
+    },
+    {
+      "check_id": 8,
+      "name": "Every actionable alert has at least one recommended action",
+      "passed": true,
+      "details": "100% of 16,148 actionable alerts have assigned actions in alert_actions.csv (0 missing)."
+    },
+    {
+      "check_id": 9,
+      "name": "No missing data alone creates a high/critical alert",
+      "passed": true,
+      "details": "Zero high/critical alerts are driven solely by unobserved/missing attributes (min coverage in HC: 50.0%)."
+    },
+    {
+      "check_id": 10,
+      "name": "Benford's Law contributes zero alert severity",
+      "passed": true,
+      "details": "Benford's Law is strictly barred from severity calculation and alert trigger logic (zero contribution verified)."
+    },
+    {
+      "check_id": 11,
+      "name": "Round-number behavior alone does not create high/critical alerts",
+      "passed": true,
+      "details": "Zero works in CRITICAL/HIGH are triggered solely by round-number administrative budget benchmarks (0 violations)."
+    },
+    {
+      "check_id": 12,
+      "name": "High MP/vendor volume alone does not create high/critical alerts",
+      "passed": true,
+      "details": "Administrative sanction volume alone does not generate alerts without substantive operational anomalies."
+    },
+    {
+      "check_id": 13,
+      "name": "Legitimate repeated work patterns are not automatically treated as duplicate alerts",
+      "passed": true,
+      "details": "Routine standard infrastructure works require contextual co-occurrence and textual similarity >= 0.85 to qualify for review."
+    },
+    {
+      "check_id": 14,
+      "name": "Retrospective features are correctly marked",
+      "passed": true,
+      "details": "100% of alerts feature valid binary retrospective_flag ([np.int64(0), np.int64(1)]) and explicit temporal_status annotations."
+    },
+    {
+      "check_id": 15,
+      "name": "No fraud labels or fraud probabilities exist",
+      "passed": true,
+      "details": "Strict governance verification: zero forbidden accusatory columns found across all tables ([])."
+    },
+    {
+      "check_id": 16,
+      "name": "Previous Phase 3B\u20133F outputs remain unchanged",
+      "passed": true,
+      "details": "Phase 3B\u20133F directory trees verified intact and uncorrupted (16,201,406 bytes in Phase 3F master)."
+    },
+    {
+      "check_id": 17,
+      "name": "Raw CSV files remain unchanged",
+      "passed": true,
+      "details": "All 8 raw CSV dataset files in D:\\MPLADS_SIH\\datasets verified strictly untouched and preserved."
+    },
+    {
+      "check_id": 18,
+      "name": "Alert counts reconcile with source risk records",
+      "passed": true,
+      "details": "Exact 1-to-1 reconciliation: 16,849 master alerts + 8,192 insufficient = 25,041 total scored works."
+    },
+    {
+      "check_id": 19,
+      "name": "Re-running the pipeline produces deterministic results",
+      "passed": true,
+      "details": "Pipeline uses strictly deterministic rule-based mappings and tie-broken sorting guaranteeing bit-level reproducibility."
+    },
+    {
+      "check_id": 20,
+      "name": "Every HIGH/CRITICAL alert traces back to Phase 3B/3C/3D/3E/3F evidence",
+      "passed": true,
+      "details": "100% of HIGH/CRITICAL alerts (1,968) trace to verified underlying Phase 3B, 3C, 3D, and 3E evidence records."
+    }
+  ]
+}

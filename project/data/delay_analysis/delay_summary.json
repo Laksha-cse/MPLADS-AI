@@ -1,0 +1,196 @@
+{
+  "snapshot_reference_date": "2026-08-27",
+  "recommendation_to_sanction": {
+    "metric_name": "recommendation_to_sanction_duration_days",
+    "total_projects": 25041,
+    "valid_duration_records": 11881,
+    "missing_date_records": 13160,
+    "mean_days": 119.93,
+    "std_days": 121.59,
+    "median_days": 86.0,
+    "p25_days": 41.0,
+    "p75_days": 149.0,
+    "p90_days": 263.0,
+    "p95_days": 354.0,
+    "min_days": 0.0,
+    "max_days": 1100.0,
+    "count_exceeds_75d_mospi_benchmark": 6665,
+    "pct_exceeds_75d_mospi_benchmark": 56.1,
+    "count_exceeds_180d_severe_delay": 2320,
+    "pct_exceeds_180d_severe_delay": 19.53,
+    "count_exceeds_365d_extreme_delay": 578,
+    "pct_exceeds_365d_extreme_delay": 4.86
+  },
+  "sanction_to_completion": {
+    "metric_name": "sanction_to_completion_duration_days",
+    "total_projects": 25041,
+    "valid_completed_duration_records": 5798,
+    "uncompleted_or_missing_sanction_records": 19243,
+    "mean_days": 265.37,
+    "std_days": 204.49,
+    "median_days": 224.5,
+    "p25_days": 103.0,
+    "p75_days": 390.0,
+    "p90_days": 554.3000000000002,
+    "p95_days": 706.1499999999996,
+    "min_days": 0.0,
+    "max_days": 933.0,
+    "count_exceeds_p90_national": 580,
+    "count_exceeds_365d": 1775,
+    "pct_exceeds_365d": 30.61
+  },
+  "active_stagnation": {
+    "metric_name": "ongoing_works_active_stagnation_analysis",
+    "snapshot_reference_date": "2026-08-27",
+    "total_ongoing_works": 15813,
+    "ongoing_with_active_dates": 6036,
+    "ongoing_mean_active_days": 590.94,
+    "ongoing_median_active_days": 597.0,
+    "ongoing_p75_active_days": 674.0,
+    "ongoing_p90_active_days": 743.0,
+    "ongoing_max_active_days": 1160.0,
+    "count_prolonged_active": 5468,
+    "count_extreme_prolonged_active": 3793,
+    "count_active_exceeds_1_year": 5623,
+    "count_active_exceeds_2_years": 629
+  },
+  "survival_analysis": {
+    "methodology": {
+      "model_type": "Non-Parametric Kaplan-Meier Product-Limit Estimator",
+      "time_origin": "Formal Administrative Sanction Date (sanction_date)",
+      "terminal_event": "Certified Physical Project Completion (completion_date)",
+      "censoring_definition": "Right-censored as ongoing / uncompleted as of 2026-08-27",
+      "observation_window": "FY 2023-24 through FY 2026-27"
+    },
+    "bias_comparison": {
+      "naive_completed_only_median_days": 224.5,
+      "naive_completed_only_mean_days": 265.37,
+      "unbiased_kaplan_meier_median_days": 688.0,
+      "bias_difference_days": 463.5,
+      "explanation": "The completed-only median is substantially lower than the right-censored Kaplan\u2013Meier estimate, demonstrating that completed-only duration analysis can materially underestimate observed project-duration risk in this snapshot."
+    },
+    "global_survival_profile": {
+      "sample_size": 11881,
+      "events_count": 5798,
+      "censored_count": 6083,
+      "censoring_rate_pct": 51.2,
+      "km_median_days": 688.0,
+      "survival_at_90d": 0.8948,
+      "survival_at_180d": 0.8007,
+      "survival_at_365d_1yr": 0.6571,
+      "survival_at_730d_2yr": 0.4667,
+      "completion_rate_at_365d_pct": 34.29,
+      "completion_rate_at_730d_pct": 53.33
+    },
+    "stratified_by_category": {
+      "Bar and Associations": {
+        "sample_size": 2,
+        "events_count": 1,
+        "censored_count": 1,
+        "censoring_rate_pct": 50.0,
+        "km_median_days": 269.0,
+        "survival_at_90d": 1.0,
+        "survival_at_180d": 1.0,
+        "survival_at_365d_1yr": 0.0,
+        "survival_at_730d_2yr": 0.0,
+        "completion_rate_at_365d_pct": 100.0,
+        "completion_rate_at_730d_pct": 100.0
+      },
+      "Normal/Others": {
+        "sample_size": 11728,
+        "events_count": 5741,
+        "censored_count": 5987,
+        "censoring_rate_pct": 51.05,
+        "km_median_days": 688.0,
+        "survival_at_90d": 0.8947,
+        "survival_at_180d": 0.7996,
+        "survival_at_365d_1yr": 0.6559,
+        "survival_at_730d_2yr": 0.466,
+        "completion_rate_at_365d_pct": 34.41,
+        "completion_rate_at_730d_pct": 53.4
+      },
+      "Repair and Renovation": {
+        "sample_size": 105,
+        "events_count": 39,
+        "censored_count": 66,
+        "censoring_rate_pct": 62.86,
+        "km_median_days": 778.0,
+        "survival_at_90d": 0.8948,
+        "survival_at_180d": 0.8756,
+        "survival_at_365d_1yr": 0.734,
+        "survival_at_730d_2yr": 0.5339,
+        "completion_rate_at_365d_pct": 26.6,
+        "completion_rate_at_730d_pct": 46.61
+      },
+      "Trust and Society": {
+        "sample_size": 39,
+        "events_count": 12,
+        "censored_count": 27,
+        "censoring_rate_pct": 69.23,
+        "km_median_days": 754.0,
+        "survival_at_90d": 0.9217,
+        "survival_at_180d": 0.9217,
+        "survival_at_365d_1yr": 0.8682,
+        "survival_at_730d_2yr": 0.6557,
+        "completion_rate_at_365d_pct": 13.18,
+        "completion_rate_at_730d_pct": 34.43
+      },
+      "Unknown": {
+        "sample_size": 7,
+        "events_count": 5,
+        "censored_count": 2,
+        "censoring_rate_pct": 28.57,
+        "km_median_days": 268.0,
+        "survival_at_90d": 0.8571,
+        "survival_at_180d": 0.8571,
+        "survival_at_365d_1yr": 0.4286,
+        "survival_at_730d_2yr": 0.2857,
+        "completion_rate_at_365d_pct": 57.14,
+        "completion_rate_at_730d_pct": 71.43
+      }
+    },
+    "stratified_by_chamber": {
+      "Lok Sabha": {
+        "sample_size": 6881,
+        "events_count": 2019,
+        "censored_count": 4862,
+        "censoring_rate_pct": 70.66,
+        "km_median_days": null,
+        "survival_at_90d": 0.9138,
+        "survival_at_180d": 0.8558,
+        "survival_at_365d_1yr": 0.7844,
+        "survival_at_730d_2yr": 0.6822,
+        "completion_rate_at_365d_pct": 21.56,
+        "completion_rate_at_730d_pct": 31.78
+      },
+      "Rajya Sabha": {
+        "sample_size": 5000,
+        "events_count": 3779,
+        "censored_count": 1221,
+        "censoring_rate_pct": 24.42,
+        "km_median_days": 336.0,
+        "survival_at_90d": 0.8686,
+        "survival_at_180d": 0.725,
+        "survival_at_365d_1yr": 0.4832,
+        "survival_at_730d_2yr": 0.2623,
+        "completion_rate_at_365d_pct": 51.68,
+        "completion_rate_at_730d_pct": 73.77
+      }
+    }
+  },
+  "triage_priority_distribution": {
+    "STANDARD_PROGRESS": 15787,
+    "CRITICAL_DELAY_REVIEW": 4332,
+    "MEDIUM_DELAY_REVIEW": 3428,
+    "HIGH_DELAY_REVIEW": 1494
+  },
+  "stagnation_bottleneck_distribution": {
+    "NO_DATES_RECORDED": 9777,
+    "COMPLETED_OR_HISTORICAL": 9228,
+    "STALLED_IN_PHYSICAL_INSPECTION": 2225,
+    "STALLED_POST_SANCTION_UNSTARTED": 2195,
+    "STALLED_IN_VENDOR_PROCUREMENT": 1027,
+    "STALLED_IN_PARTIAL_EXECUTION": 571,
+    "PROLONGED_ONGOING_EXECUTION": 18
+  }
+}

@@ -1,0 +1,665 @@
+mp_id,chamber,mp_name,state,constituency,membership_type,tenure_bracket,total_works,completed_works
+MP_LO_0001,Lok Sabha,AASHTIKAR PATIL NAGESH BAPURAO,Maharashtra,HINGOLI,Elected MP,,11,0
+MP_LO_0002,Lok Sabha,ABDUL RASHID SHEIKH,Jammu And Kashmir,BARAMULLAH,Elected MP,,11,0
+MP_LO_0003,Lok Sabha,ABHAY KUMAR SINHA,Bihar,AURANGABAD_BR,Elected MP,,43,24
+MP_LO_0004,Lok Sabha,ABHIJIT GANGOPADHYAY,West Bengal,TAMLUK,Elected MP,,40,4
+MP_LO_0005,Lok Sabha,ADITYA YADAV,Uttar Pradesh,BADAUN,Elected MP,,3,0
+MP_LO_0006,Lok Sabha,ADV GOWAAL KAGADA PADAVI,Maharashtra,NANDURBAR(ST),Elected MP,,190,0
+MP_LO_0007,Lok Sabha,ADV K FRANCIS GEORGE,Kerala,KOTTAYAM,Elected MP,,21,0
+MP_LO_0008,Lok Sabha,AFZAL ANSARI,Uttar Pradesh,GHAZIPUR,Elected MP,,26,0
+MP_LO_0009,Lok Sabha,AGA SYED RUHULLAH MEHDI,Jammu And Kashmir,SRINAGAR,Elected MP,,14,0
+MP_LO_0010,Lok Sabha,AJENDRA SINGH LODHI,Uttar Pradesh,HAMIRPUR_UP,Elected MP,,77,2
+MP_LO_0011,Lok Sabha,AKHILESH YADAV,Uttar Pradesh,KANNAUJ,Elected MP,,14,0
+MP_LO_0012,Lok Sabha,AKSHAYA YADAV,Uttar Pradesh,FIROZABAD,Elected MP,,20,20
+MP_LO_0013,Lok Sabha,ALFRED KANNGAM S ARTHUR,Manipur,OUTER MANIPUR(ST),Elected MP,,12,12
+MP_LO_0014,Lok Sabha,ALOK SHARMA,Madhya Pradesh,BHOPAL,Elected MP,,10,0
+MP_LO_0015,Lok Sabha,AMAR SHARADRAO KALE,Maharashtra,WARDHA,Elected MP,,5,0
+MP_LO_0016,Lok Sabha,AMARSING TISSO,Assam,Diphu (ST),Elected MP,,46,16
+MP_LO_0017,Lok Sabha,AMBICA G LAKSHMINARAYANA VALMIKI,Andhra Pradesh,ANANTAPUR,Elected MP,,10,0
+MP_LO_0018,Lok Sabha,AMRARAM,Rajasthan,SIKAR,Elected MP,,19,1
+MP_LO_0019,Lok Sabha,AMRINDER SINGH RAJA WARRING,Punjab,LUDHIANA,Elected MP,,7,0
+MP_LO_0020,Lok Sabha,ANAND BHADAURIYA,Uttar Pradesh,DHAURAHRA,Elected MP,,2,0
+MP_LO_0021,Lok Sabha,ANANTA NAYAK,Odisha,KEONJHAR(ST),Elected MP,,18,0
+MP_LO_0022,Lok Sabha,ANDREW J. SYNGKON,Meghalaya,SHILLONG,Elected MP,,17,0
+MP_LO_0023,Lok Sabha,ANIL BALUNI,Uttarakhand,GARHWAL,Elected MP,,1,0
+MP_LO_0024,Lok Sabha,ANIL YESHWANT DESAI,Maharashtra,MUMBAI SOUTH CENTRAL,Elected MP,,4,0
+MP_LO_0025,Lok Sabha,ANITA NAGARSINGH CHOUHAN,Madhya Pradesh,RATLAM(ST),Elected MP,,9,0
+MP_LO_0026,Lok Sabha,ANITA SUBHADARSHINI,Odisha,ASKA,Elected MP,,9,0
+MP_LO_0027,Lok Sabha,ANOOP PRADHAN BALMIKI,Uttar Pradesh,HATHRAS (SC),Elected MP,,18,18
+MP_LO_0028,Lok Sabha,ANUP SANJAY DHOTRE,Maharashtra,AKOLA,Elected MP,,13,0
+MP_LO_0029,Lok Sabha,ARUN BHARTI,Bihar,JAMUI(SC),Elected MP,,28,0
+MP_LO_0030,Lok Sabha,ARUN GOVIL,Uttar Pradesh,MEERUT,Elected MP,,12,5
+MP_LO_0031,Lok Sabha,ARUN NEHRU,Tamil Nadu,PERAMBALUR,Elected MP,,6,0
+MP_LO_0032,Lok Sabha,ARUNA. D. K,Telangana,MAHABUBNAGAR,Elected MP,,9,0
+MP_LO_0033,Lok Sabha,ARUP CHAKRABORTY,West Bengal,BANKURA,Elected MP,,4,0
+MP_LO_0034,Lok Sabha,ASHISH DUBEY,Madhya Pradesh,JABALPUR,Elected MP,,9,0
+MP_LO_0035,Lok Sabha,ATUL GARG,Uttar Pradesh,GHAZIABAD,Elected MP,,17,2
+MP_LO_0036,Lok Sabha,AVIMANYU SETHI,Odisha,BHADRAK(SC),Elected MP,,25,0
+MP_LO_0037,Lok Sabha,AWADHESH PRASAD,Uttar Pradesh,FAIZABAD,Elected MP,,48,0
+MP_LO_0038,Lok Sabha,AZAD KIRTI JHA,West Bengal,BARDHAMAN-DURGAPUR,Elected MP,,1,0
+MP_LO_0039,Lok Sabha,Abu Taher Khan,West Bengal,MURSHIDABAD,Elected MP,,7,0
+MP_LO_0040,Lok Sabha,Adv Adoor Prakash,Kerala,ATTINGAL,Elected MP,,2,0
+MP_LO_0041,Lok Sabha,Adv Dean Kuriakose,Kerala,IDUKKI,Elected MP,,82,1
+MP_LO_0042,Lok Sabha,Ajay Bhatt,Uttarakhand,NAINITAL UDHAM SINGH NAG.,Elected MP,,55,0
+MP_LO_0043,Lok Sabha,Ajay Tamta,Uttarakhand,ALMORA(SC),Elected MP,,12,0
+MP_LO_0044,Lok Sabha,Alok Kumar Suman,Bihar,GOPALGANJ (SC),Elected MP,,6,0
+MP_LO_0045,Lok Sabha,Amol Ramsing Kolhe,Maharashtra,SHIRUR,Elected MP,,20,2
+MP_LO_0046,Lok Sabha,Andimuthu Raja,Tamil Nadu,NILGIRIS(SC),Elected MP,,23,0
+MP_LO_0047,Lok Sabha,Annpurna Devi,Jharkhand,KODARMA,Elected MP,,10,0
+MP_LO_0048,Lok Sabha,Anto Antony,Kerala,PATHANAMTHITTA,Elected MP,,96,0
+MP_LO_0049,Lok Sabha,Anurag Sharma,Uttar Pradesh,JHANSI,Elected MP,,21,0
+MP_LO_0050,Lok Sabha,Anurag Singh Thakur,Himachal Pradesh,HAMIRPUR_HP,Elected MP,,12,1
+MP_LO_0051,Lok Sabha,Appalanaidu Kalisetti,Andhra Pradesh,VIZIANAGARAM,Elected MP,,11,0
+MP_LO_0052,Lok Sabha,Arvind Dharmapuri,Telangana,NIZAMABAD,Elected MP,,219,167
+MP_LO_0053,Lok Sabha,Arvind Ganpat Sawant,Maharashtra,MUMBAI SOUTH,Elected MP,,25,0
+MP_LO_0054,Lok Sabha,Asaduddin Owaisi,Telangana,HYDERABAD,Elected MP,,2,0
+MP_LO_0055,Lok Sabha,Ashok Kumar Rawat,Uttar Pradesh,MISRIKH(SC),Elected MP,,2,0
+MP_LO_0056,Lok Sabha,Ashok Kumar Yadav,Bihar,MADHUBANI,Elected MP,,1,0
+MP_LO_0057,Lok Sabha,Asit Kumar Mal,West Bengal,BOLPUR(SC),Elected MP,,74,30
+MP_LO_0058,Lok Sabha,B K PARTHASARATHI,Andhra Pradesh,HINDUPUR,Elected MP,,4,0
+MP_LO_0059,Lok Sabha,BABU SINGH KUSHWAHA,Uttar Pradesh,JAUNPUR,Elected MP,,123,0
+MP_LO_0060,Lok Sabha,BACHHAV SHOBHA DINESH,Maharashtra,DHULE,Elected MP,,8,2
+MP_LO_0061,Lok Sabha,BAG MITALI,West Bengal,ARAMBAG(SC),Elected MP,,31,0
+MP_LO_0062,Lok Sabha,BAIJAYANT PANDA,Odisha,KENDRAPARA,Elected MP,,10,0
+MP_LO_0063,Lok Sabha,BAJRANG MANOHAR SONWANE,Maharashtra,BEED,Elected MP,,7,0
+MP_LO_0064,Lok Sabha,BALABHADRA MAJHI,Odisha,NABARANGPUR(ST),Elected MP,,15,0
+MP_LO_0065,Lok Sabha,BALRAM NAIK PORIKA,Telangana,MAHABUBABAD,Elected MP,,36,0
+MP_LO_0066,Lok Sabha,BALWANT BASWANT WANKHADE,Maharashtra,AMRAVATI(SC),Elected MP,,38,0
+MP_LO_0067,Lok Sabha,BALYA MAMA SURESH GOPINATH MHATRE,Maharashtra,BHIWANDI,Elected MP,,21,0
+MP_LO_0068,Lok Sabha,BAPI HALDAR,West Bengal,MATHURAPUR(SC),Elected MP,,78,17
+MP_LO_0069,Lok Sabha,BASAVARAJ BOMMAI,Karnataka,HAVERI,Elected MP,,8,0
+MP_LO_0070,Lok Sabha,BASTIPATI NAGARAJU PANCHALINGALA,Andhra Pradesh,KURNOOL,Elected MP,,1,0
+MP_LO_0071,Lok Sabha,BHAJAN LAL JATAV,Rajasthan,KARAULI-DHOLPUR(SC),Elected MP,,5,0
+MP_LO_0072,Lok Sabha,BHARAT SINGH KUSHWAH,Madhya Pradesh,GWALIOR,Elected MP,,20,0
+MP_LO_0073,Lok Sabha,BHARATBHAI MANUBHAI SUTARIYA,Gujarat,AMRELI,Elected MP,,25,2
+MP_LO_0074,Lok Sabha,BHARTI PARDHI,Madhya Pradesh,BALAGHAT,Elected MP,,2,0
+MP_LO_0075,Lok Sabha,BHASKAR MURLIDHAR BHAGARE,Maharashtra,DINDORI(ST),Elected MP,,5,0
+MP_LO_0076,Lok Sabha,BHAUSAHEB RAJARAM WAKCHAURE,Maharashtra,SHIRDI(SC),Elected MP,,12,0
+MP_LO_0077,Lok Sabha,BHOJRAJ NAG,Chhattisgarh,KANKER(ST),Elected MP,,3,0
+MP_LO_0078,Lok Sabha,BHUMARE SANDIPANRAO ASARAM,Maharashtra,AURANGABAD_MH,Elected MP,,5,0
+MP_LO_0079,Lok Sabha,BHUPENDER YADAV,Rajasthan,ALWAR,Elected MP,,20,4
+MP_LO_0080,Lok Sabha,BIBHU PRASAD TARAI,Odisha,JAGATSINGHPUR(SC),Elected MP,,16,0
+MP_LO_0081,Lok Sabha,BIJULI KALITA MEDHI,Assam,GUWAHATI,Elected MP,,51,1
+MP_LO_0082,Lok Sabha,BIPLAB KUMAR DEB,Tripura,TRIPURA WEST,Elected MP,,5,0
+MP_LO_0083,Lok Sabha,BISHNU PADA RAY,Andaman And Nicobar Islands,ANDAMAN AND NICOBAR ISLANDS,Elected MP,,4,0
+MP_LO_0084,Lok Sabha,BRIJENDRA SINGH OLA,Rajasthan,JHUNJHUNU,Elected MP,,35,0
+MP_LO_0085,Lok Sabha,BRIJMOHAN AGRAWAL,Chhattisgarh,RAIPUR,Elected MP,,45,19
+MP_LO_0086,Lok Sabha,BUNTY VIVEK SAHU,Madhya Pradesh,CHHINDWARA,Elected MP,,33,8
+MP_LO_0087,Lok Sabha,Balashowry Vallabbhaneni,Andhra Pradesh,MACHILIPATNAM,Elected MP,,13,0
+MP_LO_0088,Lok Sabha,Bansuri Swaraj,Delhi,NEW DELHI,Elected MP,,17,0
+MP_LO_0089,Lok Sabha,Bhagirath Chaudhary,Rajasthan,AJMER,Elected MP,,24,2
+MP_LO_0090,Lok Sabha,Bharatsinhji Shankarji Dabhi,Gujarat,PATAN,Elected MP,,22,0
+MP_LO_0091,Lok Sabha,Bhola Singh,Uttar Pradesh,BULANDSHAHR(SC),Elected MP,,50,0
+MP_LO_0092,Lok Sabha,C R Patil,Gujarat,NAVSARI,Elected MP,,23,0
+MP_LO_0093,Lok Sabha,C.M.RAMESH,Andhra Pradesh,ANAKAPALLE,Elected MP,,7,0
+MP_LO_0094,Lok Sabha,CAPTAIN BRIJESH CHOWTA,Karnataka,DAKSHINA KANNADA,Elected MP,,21,0
+MP_LO_0095,Lok Sabha,CAPTAIN VIRIATO FERNANDES,Goa,SOUTH GOA,Elected MP,,2,0
+MP_LO_0096,Lok Sabha,CHAMALA KIRAN KUMAR REDDY,Telangana,BHONGIR,Elected MP,,145,106
+MP_LO_0097,Lok Sabha,CHANDAN CHAUHAN,Uttar Pradesh,BIJNOR,Elected MP,,35,0
+MP_LO_0098,Lok Sabha,CHANDRA SHEKHAR,Uttar Pradesh,NAGINA(SC),Elected MP,,213,104
+MP_LO_0099,Lok Sabha,CHANDUBHAI CHHAGANBHAI SHIHORA,Gujarat,SURENDRANAGAR,Elected MP,,23,0
+MP_LO_0100,Lok Sabha,CHARANJIT SINGH CHANNI,Punjab,JALANDHAR(SC),Elected MP,,6,0
+MP_LO_0101,Lok Sabha,CHHATRA PAL SINGH GANGWAR,Uttar Pradesh,BAREILLY,Elected MP,,24,24
+MP_LO_0102,Lok Sabha,CHHATRAPATI SHAHU SHAHAJI,Maharashtra,KOLHAPUR,Elected MP,,9,0
+MP_LO_0103,Lok Sabha,CHHOTELAL,Uttar Pradesh,ROBERTSGANJ(SC),Elected MP,,133,0
+MP_LO_0104,Lok Sabha,CHINTAMANI MAHARAJ,Chhattisgarh,SARGUJA(ST),Elected MP,,79,25
+MP_LO_0105,Lok Sabha,CHIRAG PASWAN,Bihar,HAJIPUR(SC),Elected MP,,8,0
+MP_LO_0106,Lok Sabha,CN Annadurai,Tamil Nadu,TIRUVANNAMALAI,Elected MP,,22,6
+MP_LO_0107,Lok Sabha,Chandra Prakash Joshi,Rajasthan,CHITTORGARH,Elected MP,,8,6
+MP_LO_0108,Lok Sabha,D M Kathir Anand,Tamil Nadu,VELLORE,Elected MP,,11,0
+MP_LO_0109,Lok Sabha,D Ravikumar,Tamil Nadu,VILUPPURAM(SC),Elected MP,,17,0
+MP_LO_0110,Lok Sabha,DAGGUMALLA PRASADA RAO,Andhra Pradesh,CHITTOOR,Elected MP,,96,51
+MP_LO_0111,Lok Sabha,DAMODAR AGARWAL,Rajasthan,BHILWARA,Elected MP,,43,0
+MP_LO_0112,Lok Sabha,DAROGA PRASAD SAROJ,Uttar Pradesh,LALGANJ (SC),Elected MP,,77,0
+MP_LO_0113,Lok Sabha,DARSHAN SINGH CHOUDHARY,Madhya Pradesh,HOSHANGABAD,Elected MP,,35,0
+MP_LO_0114,Lok Sabha,DEEPENDER SINGH HOODA,Haryana,ROHTAK,Elected MP,,39,5
+MP_LO_0115,Lok Sabha,DEVESH CHANDRA THAKUR,Bihar,SITAMARHI,Elected MP,,9,0
+MP_LO_0116,Lok Sabha,DEVESH SHAKYA,Uttar Pradesh,ETAH,Elected MP,,41,41
+MP_LO_0117,Lok Sabha,DHANORKAR PRATIBHA SURESH ALIAS BALUBHAU,Maharashtra,CHANDRAPUR,Elected MP,,9,0
+MP_LO_0118,Lok Sabha,DHARMENDRA PRADHAN,Odisha,SAMBALPUR,Elected MP,,4,0
+MP_LO_0119,Lok Sabha,DHARMENDRA YADAV,Uttar Pradesh,AZAMGARH,Elected MP,,20,0
+MP_LO_0120,Lok Sabha,DHAVAL LAXMANBHAI PATEL,Gujarat,VALSAD(ST),Elected MP,,5,0
+MP_LO_0121,Lok Sabha,DINESHBHAI MAKWANA,Gujarat,AHMEDABAD WEST(SC),Elected MP,,1,0
+MP_LO_0122,Lok Sabha,DR BYREDDY SHABARI,Andhra Pradesh,NANDYAL,Elected MP,,15,0
+MP_LO_0123,Lok Sabha,DR C N MANJUNATH,Karnataka,BANGALORE RURAL,Elected MP,,62,0
+MP_LO_0124,Lok Sabha,DR DHARAMVIRA GANDHI,Punjab,PATIALA,Elected MP,,42,4
+MP_LO_0125,Lok Sabha,DR KALGE SHIVAJI BANDAPPA,Maharashtra,LATUR(SC),Elected MP,,28,0
+MP_LO_0126,Lok Sabha,DR RAJKUMAR SANGWAN,Uttar Pradesh,BAGHPAT,Elected MP,,2,0
+MP_LO_0127,Lok Sabha,DR RANI SRI KUMAR,Tamil Nadu,TENKASI(SC),Elected MP,,6,4
+MP_LO_0128,Lok Sabha,DR. HEMANG JOSHI,Gujarat,VADODARA,Elected MP,,31,0
+MP_LO_0129,Lok Sabha,DR. HEMANT VISHNU SAVARA,Maharashtra,PALGHAR(ST),Elected MP,,7,0
+MP_LO_0130,Lok Sabha,DR. KIRSAN NAMDEO,Maharashtra,GADCHIROLI-CHIMUR(ST),Elected MP,,7,0
+MP_LO_0131,Lok Sabha,DR. LATA WANKHEDE,Madhya Pradesh,SAGAR,Elected MP,,62,31
+MP_LO_0132,Lok Sabha,DR. M.P ABDUSSAMAD SAMADANI,Kerala,PONNANI,Elected MP,,11,0
+MP_LO_0133,Lok Sabha,DR. MANSUKH MANDAVIYA,Gujarat,PORBANDAR,Elected MP,,14,0
+MP_LO_0134,Lok Sabha,DR. PRABHA MALLIKARJUN,Karnataka,DAVANAGERE,Elected MP,,7,0
+MP_LO_0135,Lok Sabha,DR. PRASHANT YADAORAO PADOLE,Maharashtra,BHANDARA-GONDIYA,Elected MP,,10,0
+MP_LO_0136,Lok Sabha,DR. RAJ KUMAR CHABBEWAL,Punjab,HOSHIARPUR(SC),Elected MP,,79,9
+MP_LO_0137,Lok Sabha,DR. RAJESH MISHRA,Madhya Pradesh,SIDHI,Elected MP,,38,5
+MP_LO_0138,Lok Sabha,DR. S P SINGH,Uttar Pradesh,PRATAPGARH,Elected MP,,21,0
+MP_LO_0139,Lok Sabha,DR. SHARMILA SARKAR,West Bengal,BARDHAMAN PURBA(SC),Elected MP,,7,0
+MP_LO_0140,Lok Sabha,DR.K.SUDHAKAR,Karnataka,CHIKBALLAPUR,Elected MP,,6,0
+MP_LO_0141,Lok Sabha,DR.MALLU RAVI,Telangana,NAGARKURNOOL(SC),Elected MP,,5,0
+MP_LO_0142,Lok Sabha,DULU MAHATO,Jharkhand,DHANBAD,Elected MP,,2,0
+MP_LO_0143,Lok Sabha,DURAI VAIKO,Tamil Nadu,TIRUCHIRAPPALLI,Elected MP,,9,0
+MP_LO_0144,Lok Sabha,Daggubati Purandeshwari,Andhra Pradesh,RAJAHMUNDRY,Elected MP,,2,0
+MP_LO_0145,Lok Sabha,Devendra Alias Bhole Singh,Uttar Pradesh,AKBARPUR,Elected MP,,5,0
+MP_LO_0146,Lok Sabha,Devusinh Jesingbhai Chauhan,Gujarat,KHEDA,Elected MP,,19,0
+MP_LO_0147,Lok Sabha,Dhairyasheel Sambhajirao Mane,Maharashtra,HATKANANGLE,Elected MP,,1,0
+MP_LO_0148,Lok Sabha,Dileshwar Kamait,Bihar,SUPAUL,Elected MP,,29,0
+MP_LO_0149,Lok Sabha,Dilip Saikia,Assam,Darrang-Udalguri,Elected MP,,6,0
+MP_LO_0150,Lok Sabha,Dinesh Chandra Yadav,Bihar,MADHEPURA,Elected MP,,1,0
+MP_LO_0151,Lok Sabha,Dr Chandra Sekhar Pemmasani,Andhra Pradesh,GUNTUR,Elected MP,,16,0
+MP_LO_0152,Lok Sabha,Dr Mohammad Jawed,Bihar,KISHANGANJ,Elected MP,,42,20
+MP_LO_0153,Lok Sabha,Dr Shashi Tharoor,Kerala,THIRUVANANTHAPURAM,Elected MP,,10,0
+MP_LO_0154,Lok Sabha,Dr Sukanta Majumdar,West Bengal,BALURGHAT,Elected MP,,17,0
+MP_LO_0155,Lok Sabha,Durga Das Uikey,Madhya Pradesh,BETUL(ST),Elected MP,,141,34
+MP_LO_0156,Lok Sabha,Dushyant Singh,Rajasthan,JHALAWAR-BARAN,Elected MP,,1,0
+MP_LO_0157,Lok Sabha,E. TUKARAM,Karnataka,BELLARY(ST),Elected MP,,2,0
+MP_LO_0158,Lok Sabha,E.T. MOHAMMED BASHEER,Kerala,MALAPPURAM,Elected MP,,12,0
+MP_LO_0159,Lok Sabha,EATALA RAJENDER,Telangana,MALKAJGIRI,Elected MP,,12,0
+MP_LO_0160,Lok Sabha,ESWARASAMY K,Tamil Nadu,POLLACHI,Elected MP,,6,1
+MP_LO_0161,Lok Sabha,Faggan Singh Kulaste,Madhya Pradesh,MANDLA(ST),Elected MP,,63,8
+MP_LO_0162,Lok Sabha,G. KUMAR NAIK,Karnataka,RAICHUR(ST),Elected MP,,5,0
+MP_LO_0163,Lok Sabha,GAIKWAD VARSHA EKNATH,Maharashtra,MUMBAI NORTH-CENTRAL,Elected MP,,4,0
+MP_LO_0164,Lok Sabha,GANAPATHY RAJKUMAR P,Tamil Nadu,COIMBATORE,Elected MP,,5,0
+MP_LO_0165,Lok Sabha,GAURAV GOGOI,Assam,JORHAT,Elected MP,,49,0
+MP_LO_0166,Lok Sabha,GENIBEN NAGAJI THAKOR,Gujarat,BANASKANTHA,Elected MP,,21,0
+MP_LO_0167,Lok Sabha,GM Harish Balayogi,Andhra Pradesh,AMALAPURAM(SC),Elected MP,,9,0
+MP_LO_0168,Lok Sabha,GODAM NAGESH,Telangana,ADILABAD(ST),Elected MP,,14,0
+MP_LO_0169,Lok Sabha,GOPINATH K,Tamil Nadu,KRISHNAGIRI,Elected MP,,6,0
+MP_LO_0170,Lok Sabha,GOVIND MAKTHAPPA KARJOL,Karnataka,CHITRADURGA(SC),Elected MP,,19,0
+MP_LO_0171,Lok Sabha,GURMEET SINGH MEET HAYER,Punjab,SANGRUR,Elected MP,,50,0
+MP_LO_0172,Lok Sabha,Gajendra Singh Patel,Madhya Pradesh,KHARGONE(ST),Elected MP,,110,76
+MP_LO_0173,Lok Sabha,Gajendra Singh Shekhawat,Rajasthan,JODHPUR,Elected MP,,1,0
+MP_LO_0174,Lok Sabha,Ganesan Selvam,Tamil Nadu,KANCHEEPURAM(SC),Elected MP,,48,25
+MP_LO_0175,Lok Sabha,Ganesh Singh,Madhya Pradesh,SATNA,Elected MP,,60,0
+MP_LO_0176,Lok Sabha,Giridhari Yadav,Bihar,BANKA,Elected MP,,18,5
+MP_LO_0177,Lok Sabha,Giriraj Singh,Bihar,BEGUSARAI,Elected MP,,1,0
+MP_LO_0178,Lok Sabha,Gumma Thanuja Rani,Andhra Pradesh,ARAKU(ST),Elected MP,,26,5
+MP_LO_0179,Lok Sabha,Gyaneshwar Patil,Madhya Pradesh,KHANDWA,Elected MP,,96,17
+MP_LO_0180,Lok Sabha,H.D. KUMARASWAMY,Karnataka,MANDYA,Elected MP,,8,0
+MP_LO_0181,Lok Sabha,HARENDRA SINGH MALIK,Uttar Pradesh,MUZAFFARNAGAR,Elected MP,,59,3
+MP_LO_0182,Lok Sabha,HARIBHAI PATEL,Gujarat,MAHESANA,Elected MP,,53,0
+MP_LO_0183,Lok Sabha,Harsh Malhotra,Delhi,EAST DELHI,Elected MP,,6,0
+MP_LO_0184,Lok Sabha,Hasmukh Bhai Soma Bhai Patel,Gujarat,AHMEDABAD EAST,Elected MP,,6,0
+MP_LO_0185,Lok Sabha,IMRAN MASOOD,Uttar Pradesh,SAHARANPUR,Elected MP,,10,0
+MP_LO_0186,Lok Sabha,IQRA CHOUDHARY,Uttar Pradesh,KAIRANA,Elected MP,,7,0
+MP_LO_0187,Lok Sabha,ISHA KHAN CHOUDHURY,West Bengal,MALDAHA DAKSHIN,Elected MP,,1,0
+MP_LO_0188,Lok Sabha,Indra Hang Subba,Sikkim,SIKKIM,Elected MP,,17,11
+MP_LO_0189,Lok Sabha,JAGADISH CHANDRA BARMA BASUNIA,West Bengal,COOCHBEHAR(SC),Elected MP,,40,0
+MP_LO_0190,Lok Sabha,JAGADISH SHETTAR,Karnataka,BELGAUM,Elected MP,,13,0
+MP_LO_0191,Lok Sabha,JAI PARKASH,Haryana,HISAR,Elected MP,,73,0
+MP_LO_0192,Lok Sabha,JASHUBHAI BHILUBHAI RATHVA,Gujarat,CHHOTA UDAIPUR(ST),Elected MP,,23,0
+MP_LO_0193,Lok Sabha,JITAN RAM MANJHI,Bihar,GAYA (SC),Elected MP,,4,0
+MP_LO_0194,Lok Sabha,JITENDRA KUMAR DOHARE,Uttar Pradesh,ETAWAH(SC),Elected MP,,73,69
+MP_LO_0195,Lok Sabha,JITIN PRASADA,Uttar Pradesh,PILIBHIT,Elected MP,,2,0
+MP_LO_0196,Lok Sabha,JOYANTA BASUMATARY,Assam,KOKRAJHAR (ST),Elected MP,,5,0
+MP_LO_0197,Lok Sabha,JUNE MALIAH,West Bengal,MEDINIPUR,Elected MP,,2,0
+MP_LO_0198,Lok Sabha,JYOTIRADITYA M. SCINDIA,Madhya Pradesh,GUNA,Elected MP,,25,11
+MP_LO_0199,Lok Sabha,Jagannath Sarkar,West Bengal,RANAGHAT(SC),Elected MP,,12,10
+MP_LO_0200,Lok Sabha,Jagdambika Pal,Uttar Pradesh,DOMARIYAGANJ,Elected MP,,9,0
+MP_LO_0201,Lok Sabha,Jai Prakash,Uttar Pradesh,HARDOI (SC),Elected MP,,8,2
+MP_LO_0202,Lok Sabha,Janardan Mishra,Madhya Pradesh,REWA,Elected MP,,2,0
+MP_LO_0203,Lok Sabha,Jaswantsinh Sumanbhai Bhabhor,Gujarat,DAHOD(ST),Elected MP,,138,0
+MP_LO_0204,Lok Sabha,Jitendra Singh,Jammu And Kashmir,UDHAMPUR,Elected MP,,78,0
+MP_LO_0205,Lok Sabha,Jyotsna Charandas Mahant,Chhattisgarh,KORBA,Elected MP,,127,72
+MP_LO_0206,Lok Sabha,K E PRAKASH,Tamil Nadu,ERODE,Elected MP,,14,10
+MP_LO_0207,Lok Sabha,K RADHAKRISHNAN,Kerala,ALATHUR(SC),Elected MP,,5,0
+MP_LO_0208,Lok Sabha,K Subbarayan,Tamil Nadu,TIRUPPUR,Elected MP,,38,1
+MP_LO_0209,Lok Sabha,K. C VENUGOPAL,Kerala,ALAPPUZHA,Elected MP,,27,0
+MP_LO_0210,Lok Sabha,K. RAJASHEKAR BASAVARAJ HITNAL,Karnataka,KOPPAL,Elected MP,,13,0
+MP_LO_0211,Lok Sabha,KADIYAM KAVYA,Telangana,WARANGEL(SC),Elected MP,,12,0
+MP_LO_0212,Lok Sabha,KALI CHARAN MUNDA,Jharkhand,KHUNTI(ST),Elected MP,,78,31
+MP_LO_0213,Lok Sabha,KALI CHARAN SINGH,Jharkhand,CHATRA,Elected MP,,28,0
+MP_LO_0214,Lok Sabha,KALIPADA SAREN,West Bengal,JHARGRAM(ST),Elected MP,,5,0
+MP_LO_0215,Lok Sabha,KALYAN VAIJINATHRAO KALE,Maharashtra,JALNA,Elected MP,,7,0
+MP_LO_0216,Lok Sabha,KAMAKHYA PRASAD TASA,Assam,Kaziranga,Elected MP,,22,0
+MP_LO_0217,Lok Sabha,KAMLESH JANGDE,Chhattisgarh,JANJGIR CHAMPA(SC),Elected MP,,68,59
+MP_LO_0218,Lok Sabha,KANWAR SINGH TANWAR,Uttar Pradesh,AMROHA,Elected MP,,16,16
+MP_LO_0219,Lok Sabha,KARAN BHUSHAN SINGH,Uttar Pradesh,KAISERGANJ,Elected MP,,21,1
+MP_LO_0220,Lok Sabha,KARTICK CHANDRA PAUL,West Bengal,RAIGANJ,Elected MP,,1,0
+MP_LO_0221,Lok Sabha,KISHORI LAL,Uttar Pradesh,AMETHI,Elected MP,,14,0
+MP_LO_0222,Lok Sabha,KONDA VISHWESHWAR REDDY,Telangana,CHELVELLA,Elected MP,,20,0
+MP_LO_0223,Lok Sabha,KOTA SRINIVAS POOJARY,Karnataka,UDUPI CHIKMAGALUR,Elected MP,,21,0
+MP_LO_0224,Lok Sabha,KRISHNA DEVI SHIVSHANKER PATEL,Uttar Pradesh,BANDA,Elected MP,,109,88
+MP_LO_0225,Lok Sabha,KRITI DEVI DEBBARMAN,Tripura,TRIPURA EAST(ST),Elected MP,,6,0
+MP_LO_0226,Lok Sabha,KULDEEP INDORA,Rajasthan,GANGANAGAR(SC),Elected MP,,9,0
+MP_LO_0227,Lok Sabha,Kakoli Ghosh Dastidar,West Bengal,BARASAT,Elected MP,,52,3
+MP_LO_0228,Lok Sabha,Kalanidhi Veeraswamy,Tamil Nadu,CHENNAI NORTH,Elected MP,,6,0
+MP_LO_0229,Lok Sabha,Kalyan Banerjee,West Bengal,SREERAMPUR,Elected MP,,13,8
+MP_LO_0230,Lok Sabha,Kamaljeet Sehrawat,Delhi,WEST DELHI,Elected MP,,2,0
+MP_LO_0231,Lok Sabha,Kamlesh Paswan,Uttar Pradesh,BANSGAON(SC),Elected MP,,7,0
+MP_LO_0232,Lok Sabha,Kangana Ranaut,Himachal Pradesh,MANDI,Elected MP,,96,7
+MP_LO_0233,Lok Sabha,Kani K Navas,Tamil Nadu,RAMANATHAPURAM,Elected MP,,11,0
+MP_LO_0234,Lok Sabha,Kanimozhi Karunanidhi,Tamil Nadu,THOOTHUKKUDI,Elected MP,,6,0
+MP_LO_0235,Lok Sabha,Kaushalendra Kumar,Bihar,NALANDA,Elected MP,,3,0
+MP_LO_0236,Lok Sabha,Khagen Murmu,West Bengal,MALDAHA UTTAR,Elected MP,,1,0
+MP_LO_0237,Lok Sabha,Khalilur Rahaman,West Bengal,JANGIPUR,Elected MP,,11,0
+MP_LO_0238,Lok Sabha,Kinjarapu Ram Mohan Naidu,Andhra Pradesh,SRIKAKULAM,Elected MP,,15,0
+MP_LO_0239,Lok Sabha,Kiren Rijiju,Arunachal Pradesh,ARUNACHAL WEST,Elected MP,,2,0
+MP_LO_0240,Lok Sabha,Kirti Vardhan Singh,Uttar Pradesh,GONDA,Elected MP,,12,0
+MP_LO_0241,Lok Sabha,Kishan Reddy Gangapuram,Telangana,SECUNDERABAD,Elected MP,,3,0
+MP_LO_0242,Lok Sabha,Kripanath Mallah,Assam,KARIMGANJ (SC),Elected MP,,11,0
+MP_LO_0243,Lok Sabha,Krishan Pal Gurjar,Haryana,FARIDABAD,Elected MP,,8,0
+MP_LO_0244,Lok Sabha,Krishna Prasad Tenneti,Andhra Pradesh,BAPATLA,Elected MP,,5,0
+MP_LO_0245,Lok Sabha,LALJI VERMA,Uttar Pradesh,AMBEDKAR NAGAR,Elected MP,,49,16
+MP_LO_0246,Lok Sabha,LAXMIKANT PAPPU NISHAD,Uttar Pradesh,SANT KABIR NAGAR,Elected MP,,26,0
+MP_LO_0247,Lok Sabha,LOVELY ANAND,Bihar,SHEOHAR,Elected MP,,4,0
+MP_LO_0248,Lok Sabha,LUMBARAM,Rajasthan,JALORE,Elected MP,,6,2
+MP_LO_0249,Lok Sabha,Lavu Sri Krishna Devarayalu,Andhra Pradesh,NARASARAOPET,Elected MP,,1,0
+MP_LO_0250,Lok Sabha,M. MALLESH BABU,Karnataka,KOLAR(SC),Elected MP,,6,0
+MP_LO_0251,Lok Sabha,M.K. VISHNUPRASAD,Tamil Nadu,CUDDALORE,Elected MP,,5,0
+MP_LO_0252,Lok Sabha,MADHAVANENI RAGHUNANDAN RAO,Telangana,MEDAK,Elected MP,,5,0
+MP_LO_0253,Lok Sabha,MAHESH KASHYAP,Chhattisgarh,BASTAR(ST),Elected MP,,58,6
+MP_LO_0254,Lok Sabha,MAHIMA KUMARI MEWAR,Rajasthan,RAJSAMAND,Elected MP,,17,0
+MP_LO_0255,Lok Sabha,MALVIKA DEVI,Odisha,KALAHANDI,Elected MP,,61,14
+MP_LO_0256,Lok Sabha,MALVINDER SINGH KANG,Punjab,ANANDPUR SAHIB,Elected MP,,55,7
+MP_LO_0257,Lok Sabha,MANI. A.,Tamil Nadu,DHARAMAPURI,Elected MP,,9,0
+MP_LO_0258,Lok Sabha,MANISH TEWARI,Chandigarh,CHANDIGARH,Elected MP,,8,0
+MP_LO_0259,Lok Sabha,MANJU SHARMA,Rajasthan,JAIPUR,Elected MP,,8,3
+MP_LO_0260,Lok Sabha,MANNA LAL RAWAT,Rajasthan,UDAIPUR(ST),Elected MP,,25,14
+MP_LO_0261,Lok Sabha,MANOHAR LAL,Haryana,KARNAL,Elected MP,,2,0
+MP_LO_0262,Lok Sabha,MANOJ KUMAR,Bihar,SASARAM(SC),Elected MP,,26,5
+MP_LO_0263,Lok Sabha,MANOJ TIGGA,West Bengal,ALIPURDUARS(ST),Elected MP,,10,0
+MP_LO_0264,Lok Sabha,MIAN ALTAF AHMAD,Jammu And Kashmir,ANANTNAG,Elected MP,,9,0
+MP_LO_0265,Lok Sabha,MOHIBBULLAH,Uttar Pradesh,RAMPUR,Elected MP,,103,2
+MP_LO_0266,Lok Sabha,MUHAMMED HAMDULLAH SAYEED,Lakshadweep,LAKSHADWEEP(ST),Elected MP,,8,0
+MP_LO_0267,Lok Sabha,MUKESHKUMAR CHANDRAKAANT DALAL,Gujarat,SURAT,Elected MP,,9,0
+MP_LO_0268,Lok Sabha,MURARI LAL MEENA,Rajasthan,DAUSA(ST),Elected MP,,8,0
+MP_LO_0269,Lok Sabha,MURASOLI S,Tamil Nadu,THANJAVUR,Elected MP,,31,0
+MP_LO_0270,Lok Sabha,MURLIDHAR MOHOL,Maharashtra,PUNE,Elected MP,,4,0
+MP_LO_0271,Lok Sabha,Maddila Gurumoorthy,Andhra Pradesh,TIRUPATI(SC),Elected MP,,40,3
+MP_LO_0272,Lok Sabha,Magunta Sreenivasulu Reddy,Andhra Pradesh,ONGOLE,Elected MP,,1,0
+MP_LO_0273,Lok Sabha,Mahendra Singh Solanky,Madhya Pradesh,DEWAS(SC),Elected MP,,3,0
+MP_LO_0274,Lok Sabha,Mahesh Sharma,Uttar Pradesh,GAUTAM BUDDHA NAGAR,Elected MP,,58,51
+MP_LO_0275,Lok Sabha,Mala Rajya Laxmi Shah,Uttarakhand,TEHRI GARHWAL,Elected MP,,36,3
+MP_LO_0276,Lok Sabha,Mala Roy,West Bengal,KOLKATA DAKSHIN,Elected MP,,13,4
+MP_LO_0277,Lok Sabha,Manickam Tagore B,Tamil Nadu,VIRUDHUNAGAR,Elected MP,,25,0
+MP_LO_0278,Lok Sabha,Manoj Tiwari,Delhi,NORTH EAST DELHI,Elected MP,,2,0
+MP_LO_0279,Lok Sabha,Mansukhbhai Dhanjibhai Vasava,Gujarat,BHARUCH,Elected MP,,27,0
+MP_LO_0280,Lok Sabha,Midhun Reddy,Andhra Pradesh,RAJAMPET,Elected MP,,42,3
+MP_LO_0281,Lok Sabha,Mitesh Rameshbhai Bakabhai Patel,Gujarat,ANAND,Elected MP,,28,3
+MP_LO_0282,Lok Sabha,Mohamed Haneefa,Ladakh,LADAKH,Elected MP,,1,0
+MP_LO_0283,Lok Sabha,Ms Mahua Moitra,West Bengal,KRISHNANAGAR,Elected MP,,24,2
+MP_LO_0284,Lok Sabha,Mukesh Rajput,Uttar Pradesh,FARRUKHABAD,Elected MP,,81,81
+MP_LO_0285,Lok Sabha,NABA CHARAN MAJHI,Odisha,MAYURBHANJ (ST),Elected MP,,16,0
+MP_LO_0286,Lok Sabha,NALIN SOREN,Jharkhand,DUMKA(ST),Elected MP,,43,1
+MP_LO_0287,Lok Sabha,NARAYAN DAS AHIRWAR,Uttar Pradesh,JALAUN(SC),Elected MP,,153,19
+MP_LO_0288,Lok Sabha,NARAYAN TATU RANE,Maharashtra,RATNAGIRI-SINDHUDURG,Elected MP,,10,0
+MP_LO_0289,Lok Sabha,NARESH CHANDRA UTTAM PATEL,Uttar Pradesh,FATEHPUR,Elected MP,,4,0
+MP_LO_0290,Lok Sabha,NAVEEN JINDAL,Haryana,KURUKSHETRA,Elected MP,,13,1
+MP_LO_0291,Lok Sabha,NEERAJ MAURYA,Uttar Pradesh,AONLA,Elected MP,,3,1
+MP_LO_0292,Lok Sabha,NILESH DNYANDEV LANKE,Maharashtra,AHMEDNAGAR,Elected MP,,4,0
+MP_LO_0293,Lok Sabha,Nitin Jairam Gadkari,Maharashtra,NAGPUR,Elected MP,,21,5
+MP_LO_0294,Lok Sabha,Om Birla,Rajasthan,KOTA,Elected MP,,15,3
+MP_LO_0295,Lok Sabha,Omprakash Bhupalsinh Alias Pawan Rajenimbalkar,Maharashtra,OSMANABAD,Elected MP,,21,0
+MP_LO_0296,Lok Sabha,P C Mohan,Karnataka,BANGALORE CENTRAL,Elected MP,,1,0
+MP_LO_0297,Lok Sabha,PARIMAL SUKLABAIDYA,Assam,SILCHAR,Elected MP,,1,0
+MP_LO_0298,Lok Sabha,PARSHOTTAMBHAI RUPALA,Gujarat,RAJKOT,Elected MP,,27,1
+MP_LO_0299,Lok Sabha,PARTHA BHOWMICK,West Bengal,BARRACKPUR,Elected MP,,2,0
+MP_LO_0300,Lok Sabha,PATHAN YUSUF,West Bengal,BAHARAMPUR,Elected MP,,3,1
+MP_LO_0301,Lok Sabha,PHANI BHUSAN CHOUDHURY,Assam,BARPETA,Elected MP,,16,0
+MP_LO_0302,Lok Sabha,PRABHAKAR REDDY VEMIREDDY,Andhra Pradesh,NELLORE(SC),Elected MP,,18,0
+MP_LO_0303,Lok Sabha,PRADEEP PUROHIT,Odisha,BARGARH,Elected MP,,17,0
+MP_LO_0304,Lok Sabha,PRANITI SUSHILKUMAR SHINDE,Maharashtra,SOLAPUR(SC),Elected MP,,8,0
+MP_LO_0305,Lok Sabha,PRAVEEN PATEL,Uttar Pradesh,PHULPUR,Elected MP,,2,0
+MP_LO_0306,Lok Sabha,PRIYA SAROJ,Uttar Pradesh,MACHHLISHAHR(SC),Elected MP,,276,232
+MP_LO_0307,Lok Sabha,PRIYANKA SATISH JARKIHOLI,Karnataka,CHIKKODI,Elected MP,,11,0
+MP_LO_0308,Lok Sabha,PUSHPENDRA SAROJ,Uttar Pradesh,KAUSHAMBI(SC),Elected MP,,294,0
+MP_LO_0309,Lok Sabha,Pankaj Chowdhary,Uttar Pradesh,MAHARAJGANJ_UP,Elected MP,,8,8
+MP_LO_0310,Lok Sabha,Parvatagouda Chandanagouda Gaddigoudar,Karnataka,BAGALKOT,Elected MP,,13,0
+MP_LO_0311,Lok Sabha,Piyush Vedprakash Goyal,Maharashtra,MUMBAI NORTH,Elected MP,,15,0
+MP_LO_0312,Lok Sabha,Prabhubhai Nagarbhai Vasava,Gujarat,BARDOLI(ST),Elected MP,,48,8
+MP_LO_0313,Lok Sabha,Pradan Baruah,Assam,LAKHIMPUR,Elected MP,,24,1
+MP_LO_0314,Lok Sabha,Pradeep Kumar Singh,Bihar,ARARIA,Elected MP,,49,20
+MP_LO_0315,Lok Sabha,Pradyut Bordoloi,Assam,NOWGONG,Elected MP,,16,0
+MP_LO_0316,Lok Sabha,Pralhad Venkatesh Joshi,Karnataka,DHARWAD,Elected MP,,28,5
+MP_LO_0317,Lok Sabha,Prasun Banerjee,West Bengal,HOWRAH,Elected MP,,31,0
+MP_LO_0318,Lok Sabha,Pratima Mondal,West Bengal,JOYNAGAR(SC),Elected MP,,68,20
+MP_LO_0319,Lok Sabha,Praveen Khandelwal,Delhi,CHANDINI CHOWK,Elected MP,,5,0
+MP_LO_0320,Lok Sabha,Priyanka Gandhi Vadra,Kerala,WAYANAD,Elected MP,,4,0
+MP_LO_0321,Lok Sabha,Prof SP Singh Baghel,Uttar Pradesh,AGRA(SC),Elected MP,,53,36
+MP_LO_0322,Lok Sabha,Prof Sougata Ray,West Bengal,DUM DUM,Elected MP,,1,0
+MP_LO_0323,Lok Sabha,Putta Mahesh Kumar,Andhra Pradesh,ELURU,Elected MP,,63,0
+MP_LO_0324,Lok Sabha,R.K. CHAUDHARY,Uttar Pradesh,MOHANLALGANJ(SC),Elected MP,,61,0
+MP_LO_0325,Lok Sabha,RABINDRA NARAYAN BEHERA,Odisha,JAJPUR(SC),Elected MP,,6,0
+MP_LO_0326,Lok Sabha,RACHNA BANERJEE,West Bengal,HOOGHLY,Elected MP,,26,0
+MP_LO_0327,Lok Sabha,RADHE SHYAM RATHIYA,Chhattisgarh,RAIGARH(ST),Elected MP,,36,28
+MP_LO_0328,Lok Sabha,RAHUL GANDHI,Uttar Pradesh,RAE BARELI,Elected MP,,35,1
+MP_LO_0329,Lok Sabha,RAHUL SINGH LODHI,Madhya Pradesh,DAMOH,Elected MP,,41,31
+MP_LO_0330,Lok Sabha,RAJ KUMAR ROAT,Rajasthan,BANSWARA(ST),Elected MP,,34,12
+MP_LO_0331,Lok Sabha,RAJA RAM SINGH,Bihar,KARAKAT,Elected MP,,5,0
+MP_LO_0332,Lok Sabha,RAJABHAU,Maharashtra,NASHIK,Elected MP,,18,0
+MP_LO_0333,Lok Sabha,RAJEEV BHARDWAJ,Himachal Pradesh,KANGRA,Elected MP,,25,8
+MP_LO_0334,Lok Sabha,RAJEEV RAI,Uttar Pradesh,GHOSI,Elected MP,,11,0
+MP_LO_0335,Lok Sabha,RAJESH RANJAN ALIAS PAPPU YADAV,Bihar,PURNEA,Elected MP,,70,0
+MP_LO_0336,Lok Sabha,RAJPALSINH MAHENDRASINH JADAV,Gujarat,PANCHMAHAL,Elected MP,,32,0
+MP_LO_0337,Lok Sabha,RAKESH RATHOR,Uttar Pradesh,SITAPUR,Elected MP,,20,0
+MP_LO_0338,Lok Sabha,RAKIBUL HUSSAIN,Assam,DHUBRI,Elected MP,,30,4
+MP_LO_0339,Lok Sabha,RAM PRASAD CHAUDHARY,Uttar Pradesh,BASTI,Elected MP,,13,10
+MP_LO_0340,Lok Sabha,RAMASAHAYAM RAGHURAM REDDY,Telangana,KHAMMAM,Elected MP,,19,0
+MP_LO_0341,Lok Sabha,RAMASHANKAR RAJBHAR,Uttar Pradesh,SALEMPUR,Elected MP,,104,1
+MP_LO_0342,Lok Sabha,RAMBHUAL NISHAD,Uttar Pradesh,SULTANPUR,Elected MP,,8,3
+MP_LO_0343,Lok Sabha,RAMESH AWASTHI,Uttar Pradesh,KANPUR,Elected MP,,8,1
+MP_LO_0344,Lok Sabha,RANJIT DUTTA,Assam,Sonitpur,Elected MP,,12,0
+MP_LO_0345,Lok Sabha,RAVINDRA DATTARAM WAIKAR,Maharashtra,MUMBAI NORTH WEST,Elected MP,,22,0
+MP_LO_0346,Lok Sabha,RICHARD VANLALHMANGAIHA,Mizoram,MIZORAM (ST),Elected MP,,96,60
+MP_LO_0347,Lok Sabha,ROBERT BRUCE C,Tamil Nadu,TIRUNELVELI,Elected MP,,9,0
+MP_LO_0348,Lok Sabha,ROOP KUMARI CHOUDHARY,Chhattisgarh,MAHASAMUND,Elected MP,,59,42
+MP_LO_0349,Lok Sabha,RUDRA NARAYAN PANY,Odisha,DHENKANAL,Elected MP,,5,0
+MP_LO_0350,Lok Sabha,Radha Mohan Singh,Bihar,PURVI CHAMPARAN,Elected MP,,13,8
+MP_LO_0351,Lok Sabha,Rahul Kaswan,Rajasthan,CHURU,Elected MP,,11,0
+MP_LO_0352,Lok Sabha,Rajeshbhai Naranbhai Chudasama,Gujarat,JUNAGADH,Elected MP,,14,0
+MP_LO_0353,Lok Sabha,Rajkumar Chahar,Uttar Pradesh,FATEHPUR SIKRI,Elected MP,,20,20
+MP_LO_0354,Lok Sabha,Rajnath Singh,Uttar Pradesh,LUCKNOW,Elected MP,,4,0
+MP_LO_0355,Lok Sabha,Raju Bista,West Bengal,DARJEELING,Elected MP,,90,3
+MP_LO_0356,Lok Sabha,Ram Shiromani,Uttar Pradesh,SHRAWASTI,Elected MP,,55,0
+MP_LO_0357,Lok Sabha,Ramesh Chandappa Jigajinagi,Karnataka,BIJAPUR(SC),Elected MP,,34,0
+MP_LO_0358,Lok Sabha,Ramprit Mandal,Bihar,JHANJHARPUR,Elected MP,,40,14
+MP_LO_0359,Lok Sabha,Ramvir Singh Bidhuri,Delhi,SOUTH DELHI,Elected MP,,9,0
+MP_LO_0360,Lok Sabha,Rao Inderjit Singh,Haryana,GURGAON,Elected MP,,12,1
+MP_LO_0361,Lok Sabha,Rao Rajendra Singh,Rajasthan,JAIPUR RURAL,Elected MP,,2,0
+MP_LO_0362,Lok Sabha,Ravi Shankar Prasad,Bihar,PATNA SAHIB,Elected MP,,8,2
+MP_LO_0363,Lok Sabha,Ravindra Vasantrao Chavan,Maharashtra,NANDED,Elected MP,,23,0
+MP_LO_0364,Lok Sabha,Rodmal Nagar,Madhya Pradesh,RAJGARH,Elected MP,,101,5
+MP_LO_0365,Lok Sabha,S SUPONGMEREN JAMIR,Nagaland,NAGALAND,Elected MP,,36,22
+MP_LO_0366,Lok Sabha,S Venkatesan,Tamil Nadu,MADURAI,Elected MP,,12,1
+MP_LO_0367,Lok Sabha,S. Jagathrakshakan,Tamil Nadu,ARAKKONAM,Elected MP,,15,3
+MP_LO_0368,Lok Sabha,SACHITHANANTHAM R,Tamil Nadu,DINDIGUL,Elected MP,,33,4
+MP_LO_0369,Lok Sabha,SAGAR ESHWAR KHANDRE,Karnataka,BIDAR,Elected MP,,14,0
+MP_LO_0370,Lok Sabha,SALENG A SANGMA,Meghalaya,TURA,Elected MP,,31,15
+MP_LO_0371,Lok Sabha,SAMBIT PATRA,Odisha,PURI,Elected MP,,9,0
+MP_LO_0372,Lok Sabha,SANATAN PANDEY,Uttar Pradesh,BALLIA,Elected MP,,103,0
+MP_LO_0373,Lok Sabha,SANJAY DINA PATIL,Maharashtra,MUMBAI NORTH EAST,Elected MP,,2,0
+MP_LO_0374,Lok Sabha,SANJNA JATAV,Rajasthan,BHARATPUR(SC),Elected MP,,103,53
+MP_LO_0375,Lok Sabha,SARABJEET SINGH KHALSA,Punjab,FARIDKOT(SC),Elected MP,,158,99
+MP_LO_0376,Lok Sabha,SATPAL BRAHAMCHARI,Haryana,SONEPAT,Elected MP,,31,0
+MP_LO_0377,Lok Sabha,SAVITRI THAKUR,Madhya Pradesh,DHAR(ST),Elected MP,,65,60
+MP_LO_0378,Lok Sabha,SAYANI GHOSH,West Bengal,JADAVPUR,Elected MP,,3,0
+MP_LO_0379,Lok Sabha,SELJA,Haryana,SIRSA(SC),Elected MP,,39,0
+MP_LO_0380,Lok Sabha,SELVAGANAPATHI T M,Tamil Nadu,SALEM,Elected MP,,2,0
+MP_LO_0381,Lok Sabha,SELVARAJ V,Tamil Nadu,NAGAPATTINAM(SC),Elected MP,,10,0
+MP_LO_0382,Lok Sabha,SHAFI PARAMBIL,Kerala,VADAKARA,Elected MP,,11,0
+MP_LO_0383,Lok Sabha,SHAMBHAVI,Bihar,SAMASTIPUR(SC),Elected MP,,14,0
+MP_LO_0384,Lok Sabha,SHASHANK MANI,Uttar Pradesh,DEORIA,Elected MP,,33,24
+MP_LO_0385,Lok Sabha,SHER SINGH GHUBAYA,Punjab,FIROZPUR,Elected MP,,74,55
+MP_LO_0386,Lok Sabha,SHIVMANGAL SINGH TOMAR,Madhya Pradesh,MORENA,Elected MP,,21,5
+MP_LO_0387,Lok Sabha,SHIVRAJ SINGH CHOUHAN,Madhya Pradesh,VIDISHA,Elected MP,,2,0
+MP_LO_0388,Lok Sabha,SHOBHA KARANDLAJE,Karnataka,BANGALORE NORTH,Elected MP,,20,0
+MP_LO_0389,Lok Sabha,SHOBHANABEN MAHENDRASINH BARAIYA,Gujarat,SABARKANTHA,Elected MP,,24,1
+MP_LO_0390,Lok Sabha,SHREYAS. M. PATEL,Karnataka,HASSAN,Elected MP,,16,0
+MP_LO_0391,Lok Sabha,SHRIMANT CHH UDAYANRAJE PRATAPSINHAMAHARAJ BHONSLE,Maharashtra,SATARA,Elected MP,,48,0
+MP_LO_0392,Lok Sabha,SK NURUL ISLAM,West Bengal,BASIRHAT,Elected MP,,31,3
+MP_LO_0393,Lok Sabha,SMITA UDAY WAGH,Maharashtra,JALGAON,Elected MP,,8,2
+MP_LO_0394,Lok Sabha,SUDAMA PRASAD,Bihar,ARRAH,Elected MP,,3,0
+MP_LO_0395,Lok Sabha,SUDHA R,Tamil Nadu,MAYILADUTHURAI,Elected MP,,12,0
+MP_LO_0396,Lok Sabha,SUDHAKAR SINGH,Bihar,BUXAR,Elected MP,,36,14
+MP_LO_0397,Lok Sabha,SUKANTA KUMAR PANIGRAHI,Odisha,KANDHAMAL,Elected MP,,14,0
+MP_LO_0398,Lok Sabha,SUKHDEO BHAGAT,Jharkhand,LOHARDAGA(ST),Elected MP,,13,0
+MP_LO_0399,Lok Sabha,SUKHJINDER SINGH RANDHAWA,Punjab,GURDASPUR,Elected MP,,29,0
+MP_LO_0400,Lok Sabha,SUNIL BOSE,Karnataka,CHAMARAJANAGAR(SC),Elected MP,,7,0
+MP_LO_0401,Lok Sabha,SURENDRA PRASAD YADAV,Bihar,JAHANABAD,Elected MP,,3,0
+MP_LO_0402,Lok Sabha,SURESH GOPI,Kerala,THRISSUR,Elected MP,,2,0
+MP_LO_0403,Lok Sabha,SURESH KUMAR SHETKAR,Telangana,ZAHIRABAD,Elected MP,,26,0
+MP_LO_0404,Lok Sabha,Sanjay Haribhau Jadhav,Maharashtra,PARBHANI,Elected MP,,45,0
+MP_LO_0405,Lok Sabha,Sanjay Kumar Bandi,Telangana,KARIMNAGAR,Elected MP,,12,0
+MP_LO_0406,Lok Sabha,Sanjay Seth,Jharkhand,RANCHI,Elected MP,,73,48
+MP_LO_0407,Lok Sabha,Sanjay Uttamrao Deshmukh,Maharashtra,YAVATMAL-WASHIM,Elected MP,,12,0
+MP_LO_0408,Lok Sabha,Santosh Pandey,Chhattisgarh,RAJNANDGAON,Elected MP,,61,14
+MP_LO_0409,Lok Sabha,Saptagiri Sankar Ulaka,Odisha,KORAPUT(ST),Elected MP,,26,0
+MP_LO_0410,Lok Sabha,Sasikanth Senthil,Tamil Nadu,TIRUVALLUR(SC),Elected MP,,23,2
+MP_LO_0411,Lok Sabha,Saumitra khan,West Bengal,BISHNUPUR(SC),Elected MP,,35,0
+MP_LO_0412,Lok Sabha,Shankar Lalwani,Madhya Pradesh,INDORE,Elected MP,,14,1
+MP_LO_0413,Lok Sabha,Shatrughan Sinha,West Bengal,ASANSOL,Elected MP,,1,0
+MP_LO_0414,Lok Sabha,Shri Abhishek Banerjee,West Bengal,DIAMOND HARBOUR,Elected MP,,154,39
+MP_LO_0415,Lok Sabha,Shri Amar Singh,Punjab,FATEHGARH SAHIB(SC),Elected MP,,25,0
+MP_LO_0416,Lok Sabha,Shri Amit Shah,Gujarat,GANDHINAGAR,Elected MP,,3,0
+MP_LO_0417,Lok Sabha,Shri Anil Firojiya,Madhya Pradesh,UJJAIN(SC),Elected MP,,35,0
+MP_LO_0418,Lok Sabha,Shri Arjun Ram Meghwal,Rajasthan,BIKANER(SC),Elected MP,,20,3
+MP_LO_0419,Lok Sabha,Shri Arun Kumar Sagar,Uttar Pradesh,SHAHJAHANPUR(SC),Elected MP,,4,2
+MP_LO_0420,Lok Sabha,Shri B Y Raghavendra,Karnataka,SHIMOGA,Elected MP,,4,0
+MP_LO_0421,Lok Sabha,Shri Benny Behanan,Kerala,CHALAKUDY,Elected MP,,5,0
+MP_LO_0422,Lok Sabha,Shri Bhartruhari Mahtab,Odisha,CUTTACK,Elected MP,,14,0
+MP_LO_0423,Lok Sabha,Shri Chandra Prakash Choudhary,Jharkhand,GIRIDIH,Elected MP,,457,0
+MP_LO_0424,Lok Sabha,Shri Dharambir Singh,Haryana,BHIWANI MAHENDRAGARH,Elected MP,,24,1
+MP_LO_0425,Lok Sabha,Shri Gurjeet Singh Aujla,Punjab,AMRITSAR,Elected MP,,31,6
+MP_LO_0426,Lok Sabha,Shri Hanuman Beniwal,Rajasthan,NAGAUR,Elected MP,,163,139
+MP_LO_0427,Lok Sabha,Shri Hibi Eden,Kerala,ERNAKULAM,Elected MP,,19,0
+MP_LO_0428,Lok Sabha,Shri Janardan Singh Sigriwal,Bihar,MAHARAJGANJ_BR,Elected MP,,9,0
+MP_LO_0429,Lok Sabha,Shri Jual Oram,Odisha,SUNDARGARH (ST),Elected MP,,81,2
+MP_LO_0430,Lok Sabha,Shri Jugal Kishore Sharma,Jammu And Kashmir,JAMMU,Elected MP,,29,0
+MP_LO_0431,Lok Sabha,Shri Karti P Chidambaram,Tamil Nadu,SIVAGANGA,Elected MP,,18,12
+MP_LO_0432,Lok Sabha,Shri Kumbakudi Sudhakaran,Kerala,KANNUR,Elected MP,,54,0
+MP_LO_0433,Lok Sabha,Shri LS Tejasvi Surya,Karnataka,BANGALORE SOUTH,Elected MP,,12,0
+MP_LO_0434,Lok Sabha,Shri M K Raghavan,Kerala,KOZHIKODE,Elected MP,,3,0
+MP_LO_0435,Lok Sabha,Shri NK Premachandran,Kerala,KOLLAM,Elected MP,,27,8
+MP_LO_0436,Lok Sabha,Shri Narendra Modi,Uttar Pradesh,VARANASI,Elected MP,,46,0
+MP_LO_0437,Lok Sabha,Shri PP Chaudhary,Rajasthan,PALI,Elected MP,,7,0
+MP_LO_0438,Lok Sabha,Shri Rajmohan Unnithan,Kerala,KASARAGOD,Elected MP,,11,0
+MP_LO_0439,Lok Sabha,Shri Sarbananda Sonowal (18LS),Assam,DIBRUGARH,Elected MP,,8,0
+MP_LO_0440,Lok Sabha,Shri Sudheer Gupta,Madhya Pradesh,MANDSOUR,Elected MP,,66,26
+MP_LO_0441,Lok Sabha,Shri Suresh Kodikunnil,Kerala,MAVELIKKARA(SC),Elected MP,,12,5
+MP_LO_0442,Lok Sabha,Shri Tapir Gao,Arunachal Pradesh,ARUNACHAL EAST,Elected MP,,48,29
+MP_LO_0443,Lok Sabha,Shri vijayakumar Vasanth,Tamil Nadu,KANNIYAKUMARI,Elected MP,,18,0
+MP_LO_0444,Lok Sabha,Shripad Yesso Naik,Goa,NORTH GOA,Elected MP,,2,0
+MP_LO_0445,Lok Sabha,Shrirang Appa Barne,Maharashtra,MAVAL,Elected MP,,9,0
+MP_LO_0446,Lok Sabha,Shyamkumar,Maharashtra,RAMTEK(SC),Elected MP,,5,0
+MP_LO_0447,Lok Sabha,Sivanath Kesineni,Andhra Pradesh,VIJAYAWADA,Elected MP,,1,0
+MP_LO_0448,Lok Sabha,Smt Anupriya Patel,Uttar Pradesh,MIRZAPUR,Elected MP,,4,0
+MP_LO_0449,Lok Sabha,Smt Aparajita Sarangi,Odisha,BHUBANESWAR,Elected MP,,37,0
+MP_LO_0450,Lok Sabha,Smt Dimple Yadav,Uttar Pradesh,MAINPURI,Elected MP,,25,0
+MP_LO_0451,Lok Sabha,Smt Harsimrat Kaur Badal,Punjab,BHATINDA,Elected MP,,86,11
+MP_LO_0452,Lok Sabha,Smt Hema Malini,Uttar Pradesh,MATHURA,Elected MP,,3,0
+MP_LO_0453,Lok Sabha,Smt Himadri Singh,Madhya Pradesh,SHAHDOL (ST),Elected MP,,13,5
+MP_LO_0454,Lok Sabha,Smt Poonamben Hematbhai Maadam,Gujarat,JAMNAGAR,Elected MP,,16,0
+MP_LO_0455,Lok Sabha,Smt Raksha Nikhil Khadse,Maharashtra,RAVER,Elected MP,,1,1
+MP_LO_0456,Lok Sabha,Smt S Jothimani,Tamil Nadu,KARUR,Elected MP,,1,0
+MP_LO_0457,Lok Sabha,Smt Sajda Ahmed,West Bengal,ULUBERIA,Elected MP,,18,5
+MP_LO_0458,Lok Sabha,Smt Sangeeta Kumari Singh Deo,Odisha,BOLANGIR,Elected MP,,12,0
+MP_LO_0459,Lok Sabha,Smt Satabdi Roy (Banerjee),West Bengal,BIRBHUM,Elected MP,,19,9
+MP_LO_0460,Lok Sabha,Smt Supriya Sadanand Sule,Maharashtra,BARAMATI,Elected MP,,9,0
+MP_LO_0461,Lok Sabha,Smt Veena Devi,Bihar,VAISHALI,Elected MP,,7,7
+MP_LO_0462,Lok Sabha,Sribharat MathuKumli,Andhra Pradesh,VISAKHAPATNAM,Elected MP,,10,0
+MP_LO_0463,Lok Sabha,Sudip Bandyopadhyay,West Bengal,KOLKATA UTTAR,Elected MP,,1,0
+MP_LO_0464,Lok Sabha,Sunil Dattatray Tatkare,Maharashtra,RAIGAD,Elected MP,,2,0
+MP_LO_0465,Lok Sabha,Suresh Kumar Kashyap,Himachal Pradesh,SHIMLA (SC),Elected MP,,27,5
+MP_LO_0466,Lok Sabha,Swami Sachchidanandhari Sakshi ji Maharaj,Uttar Pradesh,UNNAO,Elected MP,,10,8
+MP_LO_0467,Lok Sabha,TANGELLA UDAY SRINIVAS,Andhra Pradesh,KAKINADA,Elected MP,,5,0
+MP_LO_0468,Lok Sabha,TANUJ PUNIA,Uttar Pradesh,BARABANKI(SC),Elected MP,,1,0
+MP_LO_0469,Lok Sabha,THANGA TAMILSELVAN,Tamil Nadu,THENI,Elected MP,,11,0
+MP_LO_0470,Lok Sabha,THARANIVENTHAN M S,Tamil Nadu,ARANI,Elected MP,,64,9
+MP_LO_0471,Lok Sabha,TOKHAN SAHU,Chhattisgarh,BILASPUR,Elected MP,,24,10
+MP_LO_0472,Lok Sabha,TRIVENDRA SINGH RAWAT,Uttarakhand,HARDWAR,Elected MP,,7,0
+MP_LO_0473,Lok Sabha,Thalikkottai Rajuthevar Baalu,Tamil Nadu,SRIPERUMBUDUR,Elected MP,,21,0
+MP_LO_0474,Lok Sabha,Thiru Dayanidhi Maran,Tamil Nadu,CHENNAI CENTRAL,Elected MP,,1,0
+MP_LO_0475,Lok Sabha,Thirumaa Valavan Thol,Tamil Nadu,CHIDAMBARAM(SC),Elected MP,,6,0
+MP_LO_0476,Lok Sabha,UJJWAL RAMAN SINGH,Uttar Pradesh,ALLAHABAD,Elected MP,,4,0
+MP_LO_0477,Lok Sabha,UMMEDA RAM BENIWAL,Rajasthan,BARMER,Elected MP,,6,1
+MP_LO_0478,Lok Sabha,V S Matheswaran,Tamil Nadu,NAMAKKAL,Elected MP,,21,1
+MP_LO_0479,Lok Sabha,V. SOMANNA,Karnataka,TUMKUR,Elected MP,,9,0
+MP_LO_0480,Lok Sabha,VAMSI KRISHNA GADDAM,Telangana,PEDDAPALLE,Elected MP,,2,0
+MP_LO_0481,Lok Sabha,VARUN CHAUDHRY,Haryana,AMBALA (SC),Elected MP,,11,0
+MP_LO_0482,Lok Sabha,VIJAYLAKSHMI DEVI,Bihar,SIWAN,Elected MP,,17,0
+MP_LO_0483,Lok Sabha,VINOD KUMAR BIND,Uttar Pradesh,BHADOHI,Elected MP,,233,0
+MP_LO_0484,Lok Sabha,VIRENDRA SINGH,Uttar Pradesh,CHANDAULI,Elected MP,,7,2
+MP_LO_0485,Lok Sabha,VISHAL,Maharashtra,SANGLI,Elected MP,,5,0
+MP_LO_0486,Lok Sabha,VISHWESHWAR HEGDE KAGERI,Karnataka,UTTARA KANNADA,Elected MP,,1,0
+MP_LO_0487,Lok Sabha,VIVEK THAKUR,Bihar,NAWADA,Elected MP,,1,0
+MP_LO_0488,Lok Sabha,Vaithilingam Ve,Puducherry,Puducherry,Elected MP,,12,6
+MP_LO_0489,Lok Sabha,Vellalath Kochukrishnan Nair Sreekandan,Kerala,PALAKKAD,Elected MP,,19,0
+MP_LO_0490,Lok Sabha,Vijay Baghel,Chhattisgarh,DURG,Elected MP,,25,7
+MP_LO_0491,Lok Sabha,Vijay Kumar Dubey,Uttar Pradesh,KUSHI NAGAR,Elected MP,,99,0
+MP_LO_0492,Lok Sabha,Vinod Chavda,Gujarat,KACHCHH(SC),Elected MP,,22,2
+MP_LO_0493,Lok Sabha,Virendra Kumar,Madhya Pradesh,TIKAMGARH(SC),Elected MP,,22,2
+MP_LO_0494,Lok Sabha,Vishnu Dayal Ram,Jharkhand,PALAMU(SC),Elected MP,,1,0
+MP_LO_0495,Lok Sabha,Vishnu Dutt Sharma,Madhya Pradesh,KHAJURAHO,Elected MP,,15,2
+MP_LO_0496,Lok Sabha,Y S Avinash Reddy,Andhra Pradesh,KADAPA,Elected MP,,60,0
+MP_LO_0497,Lok Sabha,YADUVEER KRISHNADATTA CHAMARAJA WADIYAR,Karnataka,MYSORE,Elected MP,,1,0
+MP_LO_0498,Lok Sabha,ZIA UR REHMAN,Uttar Pradesh,SAMBHAL,Elected MP,,67,0
+MP_RA_0499,Rajya Sabha,Dr. Ajeet Madhavrao Gopchade,Maharashtra,,Elected MP,2024-30,43,3
+MP_RA_0500,Rajya Sabha,Dr. Anil Sukhdeorao Bonde,Maharashtra,,Elected MP,2022-2028,52,23
+MP_RA_0501,Rajya Sabha,Dr. Ashok Kumar Mittal,Punjab,,Elected MP,2022-2028,28,6
+MP_RA_0502,Rajya Sabha,Dr. Bhim Singh,Bihar,,Elected MP,2024-2030,119,94
+MP_RA_0503,Rajya Sabha,Dr. Dharmasthala Veerendra Heggade,Karnataka,,Nominated MP,2022-2028,399,201
+MP_RA_0504,Rajya Sabha,Dr. Dharmshila Gupta,Bihar,,Elected MP,2024-30,57,51
+MP_RA_0505,Rajya Sabha,Dr. Dinesh Sharma,Uttar Pradesh,,Elected MP,2023-2026,13,1
+MP_RA_0506,Rajya Sabha,Dr. Faiyaz Ahmad,Bihar,,Elected MP,2022-2028,67,62
+MP_RA_0507,Rajya Sabha,Dr. John Brittas,Kerala,,Elected MP,2021-2027,42,30
+MP_RA_0508,Rajya Sabha,Dr. K. Laxman,Uttar Pradesh,,Elected MP,2022-2028,280,261
+MP_RA_0509,Rajya Sabha,Dr. Kalpana Saini,Uttarakhand,,Elected MP,2022-2028,63,18
+MP_RA_0510,Rajya Sabha,Dr. Kavita Patidar,Madhya Pradesh,,Elected MP,2022-2028,133,107
+MP_RA_0511,Rajya Sabha,Dr. L. Murugan,Madhya Pradesh,,Elected MP,2024-30,10,1
+MP_RA_0512,Rajya Sabha,Dr. Laxmikant Bajpayee,Uttar Pradesh,,Elected MP,2022-2028,21,1
+MP_RA_0513,Rajya Sabha,Dr. M. Dhanapal,Tamil Nadu,,Elected MP,2025-2031,8,0
+MP_RA_0514,Rajya Sabha,Dr. Medha Vishram Kulkarni,Maharashtra,,Elected MP,2024-30,27,3
+MP_RA_0515,Rajya Sabha,Dr. Parmar Jashvantsinh Salamsinh,Gujarat,,Elected MP,2024-30,75,40
+MP_RA_0516,Rajya Sabha,Dr. Radha Mohan Das Agrawal,Uttar Pradesh,,Elected MP,2022-2028,13,12
+MP_RA_0517,Rajya Sabha,Dr. Sandeep Kumar Pathak,Punjab,,Elected MP,2022-2028,257,6
+MP_RA_0518,Rajya Sabha,Dr. Sangeeta Balwant,Uttar Pradesh,,Elected MP,2024-2030,76,0
+MP_RA_0519,Rajya Sabha,Dr. Sarfraz Ahmad,Jharkhand,,Elected MP,2024-30,91,7
+MP_RA_0520,Rajya Sabha,Dr. Sasmit Patra,Odisha,,Elected MP,2022-2028,90,22
+MP_RA_0521,Rajya Sabha,Dr. Sikander Kumar,Himachal Pradesh,,Elected MP,2022-2028,235,125
+MP_RA_0522,Rajya Sabha,Dr. Sudhanshu Trivedi,Uttar Pradesh,,Elected MP,2024-30,12,9
+MP_RA_0523,Rajya Sabha,Dr. Syed Naseer Hussain,Karnataka,,Elected MP,2024-2030,10,0
+MP_RA_0524,Rajya Sabha,Dr. V. Sivadasan,Kerala,,Elected MP,2021-27,6,1
+MP_RA_0525,Rajya Sabha,Dr. Vikramjit Singh Sahney,Punjab,,Elected MP,2022-2028,44,10
+MP_RA_0526,Rajya Sabha,Ms. Dola Sen,West Bengal,,Elected MP,2023-2029,4,0
+MP_RA_0527,Rajya Sabha,Prof. Manoj Kumar Jha,Bihar,,Elected MP,2024-30,81,17
+MP_RA_0528,Rajya Sabha,Prof. Ram Gopal Yadav,Uttar Pradesh,,Elected MP,2020-2026,47,24
+MP_RA_0529,Rajya Sabha,Shri A. A. Rahim,Kerala,,Elected MP,2022-2028,24,4
+MP_RA_0530,Rajya Sabha,Shri Abdul Wahab,Kerala,,Elected MP,2021-2027,98,50
+MP_RA_0531,Rajya Sabha,Shri Aditya Prasad,Jharkhand,,Elected MP,2022-2028,151,139
+MP_RA_0532,Rajya Sabha,Shri Ajay Makan,Karnataka,,Elected MP,2024-2030,4,0
+MP_RA_0533,Rajya Sabha,Shri Akhilesh Prasad Singh,Bihar,,Elected MP,2024-30,22,7
+MP_RA_0534,Rajya Sabha,Shri Amar Pal Maurya,Uttar Pradesh,,Elected MP,2024-30,23,1
+MP_RA_0535,Rajya Sabha,Shri Anil Kumar Yadav Mandadi,Telangana,,Elected MP,2024-30,61,46
+MP_RA_0536,Rajya Sabha,Shri Arun Singh,Uttar Pradesh,,Elected MP,2020-2026,49,22
+MP_RA_0537,Rajya Sabha,Shri Ashok Singh,Madhya Pradesh,,Elected MP,2024-30,28,3
+MP_RA_0538,Rajya Sabha,Shri Ashokrao Shankarrao Chavan,Maharashtra,,Elected MP,2024-2030,6,0
+MP_RA_0539,Rajya Sabha,Shri Ashwini Vaishnaw,Odisha,,Elected MP,2024-2030,4,0
+MP_RA_0540,Rajya Sabha,Shri B. Parthasaradhi Reddy,Telangana,,Elected MP,2022-2028,7,0
+MP_RA_0541,Rajya Sabha,Shri B.L. Verma,Uttar Pradesh,,Elected MP,2020-2026,354,335
+MP_RA_0542,Rajya Sabha,Shri Babubhai Jesangbhai Desai,Gujarat,,Elected MP,2023-2029,134,64
+MP_RA_0543,Rajya Sabha,Shri Baburam Nishad,Uttar Pradesh,,Elected MP,2022-2028,463,338
+MP_RA_0544,Rajya Sabha,Shri Balyogi Umeshnath,Madhya Pradesh,,Elected MP,2024-30,28,1
+MP_RA_0545,Rajya Sabha,Shri Banshilal Gurjar,Madhya Pradesh,,Elected MP,2024-30,14,4
+MP_RA_0546,Rajya Sabha,Shri Birendra Prasad Baishya,Assam,,Elected MP,2025-2031,15,0
+MP_RA_0547,Rajya Sabha,Shri Brij Lal,Uttar Pradesh,,Elected MP,2020-2026,125,112
+MP_RA_0548,Rajya Sabha,Shri Chandrakant Damodar Handore,Maharashtra,,Elected MP,2024-30,16,2
+MP_RA_0549,Rajya Sabha,Shri Chunnilal Garasiya,Rajasthan,,Elected MP,2024-30,76,10
+MP_RA_0550,Rajya Sabha,Shri Damodar Rao Divakonda,Telangana,,Elected MP,2022-2028,192,89
+MP_RA_0551,Rajya Sabha,Shri Derek O' Brien,West Bengal,,Elected MP,2023-2029,1,0
+MP_RA_0552,Rajya Sabha,Shri Devendra Pratap Singh,Chhattisgarh,,Elected MP,2024-2030,7,0
+MP_RA_0553,Rajya Sabha,Shri Dhananjay Bhimrao Mahadik,Maharashtra,,Elected MP,2022-2028,33,15
+MP_RA_0554,Rajya Sabha,Shri Dorjee Tshering Lepcha,Sikkim,,Elected MP,2024-2030,69,54
+MP_RA_0555,Rajya Sabha,Shri G.C. Chandrashekhar,Karnataka,,Elected MP,2024-30,36,13
+MP_RA_0556,Rajya Sabha,Shri Ghanshyam Tiwari,Rajasthan,,Elected MP,2022-2028,44,21
+MP_RA_0557,Rajya Sabha,Shri Golla Baburao,Andhra Pradesh,,Elected MP,2024-30,12,1
+MP_RA_0558,Rajya Sabha,Shri Govindbhai Laljibhai Dholakia,Gujarat,,Elected MP,2024-30,31,9
+MP_RA_0559,Rajya Sabha,Shri Gulam Ali,Jammu And Kashmir,,Nominated MP,2022-2028,157,147
+MP_RA_0560,Rajya Sabha,Shri Harbhajan Singh,Punjab,,Elected MP,2022-2028,116,40
+MP_RA_0561,Rajya Sabha,Shri Hardeep Singh Puri,Uttar Pradesh,,Elected MP,2020-2026,324,235
+MP_RA_0562,Rajya Sabha,Shri Haris Beeran,Kerala,,Elected MP,2024-2030,14,0
+MP_RA_0563,Rajya Sabha,Shri Harsh Mahajan,Himachal Pradesh,,Elected MP,2024-2030,168,94
+MP_RA_0564,Rajya Sabha,Shri I.S. Inbadurai,Tamil Nadu,,Elected MP,2025-2031,13,0
+MP_RA_0565,Rajya Sabha,Shri Ilaiyaraaja,Tamil Nadu,,Nominated MP,2022-2028,22,10
+MP_RA_0566,Rajya Sabha,Shri Imran Pratapgarhi,Maharashtra,,Elected MP,2022-28,41,30
+MP_RA_0567,Rajya Sabha,Shri Jagat Prakash Nadda,Gujarat,,Elected MP,2024-2030,5,0
+MP_RA_0568,Rajya Sabha,Shri Jaggesh,Karnataka,,Elected MP,2022-2028,133,93
+MP_RA_0569,Rajya Sabha,Shri Jairam Ramesh,Karnataka,,Elected MP,2022-2028,60,14
+MP_RA_0570,Rajya Sabha,Shri Javed Ali Khan,Uttar Pradesh,,Elected MP,2022-2028,146,118
+MP_RA_0571,Rajya Sabha,Shri Jayant Chaudhary,Uttar Pradesh,,Elected MP,2022-2028,17,5
+MP_RA_0572,Rajya Sabha,Shri Jogen Mohan,Assam,,Elected MP,2026-2032,1,0
+MP_RA_0573,Rajya Sabha,Shri Jose K. Mani,Kerala,,Elected MP,2024-2030,25,0
+MP_RA_0574,Rajya Sabha,Shri K.R.N. Rajeshkumar,Tamil Nadu,,Elected MP,2022-2028,61,38
+MP_RA_0575,Rajya Sabha,Shri Kanad Purkayastha,Assam,,Elected MP,2025-2031,19,0
+MP_RA_0576,Rajya Sabha,Shri Kapil Sibal,Uttar Pradesh,,Elected MP,2022-2028,83,39
+MP_RA_0577,Rajya Sabha,Shri Kartikeya Sharma,Haryana,,Elected MP,2022-2028,1,0
+MP_RA_0578,Rajya Sabha,Shri Kesridevsinh Jhala,Gujarat,,Elected MP,2023-2029,36,3
+MP_RA_0579,Rajya Sabha,Shri Khiru Mahto,Bihar,,Elected MP,2022-2028,110,101
+MP_RA_0580,Rajya Sabha,Shri Lahar Singh Siroya,Karnataka,,Elected MP,2022-2028,3,0
+MP_RA_0581,Rajya Sabha,Shri Madan Rathore,Rajasthan,,Elected MP,2024-30,48,7
+MP_RA_0582,Rajya Sabha,Shri Mahendra Bhatt,Uttarakhand,,Elected MP,2024-30,30,2
+MP_RA_0583,Rajya Sabha,Shri Manan Kumar Mishra,Bihar,,Elected MP,2024-2028,37,0
+MP_RA_0584,Rajya Sabha,Shri Manas Ranjan Mangaraj,Odisha,,Elected MP,2022-2028,31,1
+MP_RA_0585,Rajya Sabha,Shri Masthan Rao Yadav Beedha,Andhra Pradesh,,Elected MP,2024-2028,30,0
+MP_RA_0586,Rajya Sabha,Shri Mayankkumar Nayak,Gujarat,,Elected MP,2024-30,49,3
+MP_RA_0587,Rajya Sabha,Shri Meda Raghunadha Reddy,Andhra Pradesh,,Elected MP,2024-2030,100,33
+MP_RA_0588,Rajya Sabha,Shri Milind Murli Deora,Maharashtra,,Elected MP,2024-2030,2,0
+MP_RA_0589,Rajya Sabha,Shri Mithlesh Kumar,Uttar Pradesh,,Elected MP,2022-2028,196,193
+MP_RA_0590,Rajya Sabha,Shri Mohammed Nadimul Haque,West Bengal,,Elected MP,2024-2030,3,0
+MP_RA_0591,Rajya Sabha,Shri Mukul Wasnik,Rajasthan,,Elected MP,2022-2028,107,52
+MP_RA_0592,Rajya Sabha,Shri Nagendra Ray,West Bengal,,Elected MP,2023-29,5,1
+MP_RA_0593,Rajya Sabha,Shri Narain Dass Gupta,Delhi,,Elected MP,2024-2030,10,0
+MP_RA_0594,Rajya Sabha,Shri Narayanasa K. Bhandage,Karnataka,,Elected MP,2024-2030,83,68
+MP_RA_0595,Rajya Sabha,Shri Naresh Bansal,Uttarakhand,,Elected MP,2020-2026,117,70
+MP_RA_0596,Rajya Sabha,Shri Naveen Jain,Uttar Pradesh,,Elected MP,2024-30,29,5
+MP_RA_0597,Rajya Sabha,Shri Neeraj Shekhar,Uttar Pradesh,,Elected MP,2020-2026,93,40
+MP_RA_0598,Rajya Sabha,Shri Nitin Laxmanrao Jadhav Patil,Maharashtra,,Elected MP,2024-2028,3,0
+MP_RA_0599,Rajya Sabha,Shri P. Chidambaram,Tamil Nadu,,Elected MP,2022-2028,82,56
+MP_RA_0600,Rajya Sabha,Shri P. P. Suneer,Kerala,,Elected MP,2024-2030,8,0
+MP_RA_0601,Rajya Sabha,Shri P. Wilson,Tamil Nadu,,Elected MP,2025-2031,2,0
+MP_RA_0602,Rajya Sabha,Shri Pabitra Margherita,Assam,,Elected MP,2022-28,40,1
+MP_RA_0603,Rajya Sabha,Shri Paka Venkata Satyanarayana,Andhra Pradesh,,Elected MP,2025-2028,1,0
+MP_RA_0604,Rajya Sabha,Shri Pradip Kumar Varma,Jharkhand,,Elected MP,2024-30,54,23
+MP_RA_0605,Rajya Sabha,Shri Praful Patel,Maharashtra,,Elected MP,2024-2030,36,1
+MP_RA_0606,Rajya Sabha,Shri Pramod Tiwari,Rajasthan,,Elected MP,2022-2028,84,40
+MP_RA_0607,Rajya Sabha,Shri R. Dharmar,Tamil Nadu,,Elected MP,2022-2028,153,129
+MP_RA_0608,Rajya Sabha,Shri R. Girirajan,Tamil Nadu,,Elected MP,2022-2028,123,51
+MP_RA_0609,Rajya Sabha,Shri Raghav Chadha,Punjab,,Elected MP,2022-2028,6,3
+MP_RA_0610,Rajya Sabha,Shri Rajeev Shukla,Chhattisgarh,,Elected MP,2022-28,13,1
+MP_RA_0611,Rajya Sabha,Shri Rajib Bhattacharjee,Tripura,,Elected MP,2024-28,31,3
+MP_RA_0612,Rajya Sabha,Shri Ramji,Uttar Pradesh,,Elected MP,2020-2026,236,152
+MP_RA_0613,Rajya Sabha,Shri Ramji Lal Suman,Uttar Pradesh,,Elected MP,2024-30,29,29
+MP_RA_0614,Rajya Sabha,Shri Randeep Singh Surjewala,Rajasthan,,Elected MP,2022-2028,80,30
+MP_RA_0615,Rajya Sabha,Shri Ratanjit Pratap Narain Singh,Uttar Pradesh,,Elected MP,2024-30,31,4
+MP_RA_0616,Rajya Sabha,Shri Ravi Chandra Vaddiraju,Telangana,,Elected MP,2024-30,95,16
+MP_RA_0617,Rajya Sabha,Shri Rwngwra Narzary,Assam,,Elected MP,2022-2028,117,14
+MP_RA_0618,Rajya Sabha,Shri Ryaga Krishnaiah,Andhra Pradesh,,Elected MP,2024-28,24,2
+MP_RA_0619,Rajya Sabha,Shri S Niranjan Reddy,Andhra Pradesh,,Elected MP,2022-2028,10,3
+MP_RA_0620,Rajya Sabha,Shri S. Jaishankar,Gujarat,,Elected MP,2023-2029,18,6
+MP_RA_0621,Rajya Sabha,Shri S. Kalyanasundaram,Tamil Nadu,,Elected MP,2022-2028,90,47
+MP_RA_0622,Rajya Sabha,Shri S. Selvaganabathy,Puducherry,,Elected MP,2021-2027,51,22
+MP_RA_0623,Rajya Sabha,Shri S.R. Sivalingam,Tamil Nadu,,Elected MP,2025-2031,5,0
+MP_RA_0624,Rajya Sabha,Shri Sadanand Mhalu Shet Tanavade,Goa,,Elected MP,2023-2029,13,4
+MP_RA_0625,Rajya Sabha,Shri Samik Bhattacharya,West Bengal,,Elected MP,2024-30,14,3
+MP_RA_0626,Rajya Sabha,Shri Samirul Islam,West Bengal,,Elected MP,2023-2029,1,0
+MP_RA_0627,Rajya Sabha,Shri Sandosh Kumar P,Kerala,,Elected MP,2022-2028,35,14
+MP_RA_0628,Rajya Sabha,Shri Sanjay Raut,Maharashtra,,Elected MP,2022-2028,13,1
+MP_RA_0629,Rajya Sabha,Shri Sanjay Seth,Uttar Pradesh,,Elected MP,2024-2030,17,11
+MP_RA_0630,Rajya Sabha,Shri Sanjay Singh,Delhi,,Elected MP,2024-2030,10,0
+MP_RA_0631,Rajya Sabha,Shri Sant Balbir Singh,Punjab,,Elected MP,2022-2028,175,109
+MP_RA_0632,Rajya Sabha,Shri Satish Chandra Dubey,Bihar,,Elected MP,2022-2028,103,92
+MP_RA_0633,Rajya Sabha,Shri Satnam Singh Sandhu,Chandigarh,,Nominated MP,2024-2030,9,1
+MP_RA_0634,Rajya Sabha,Shri Shambhu Sharan Patel,Bihar,,Elected MP,2022-2028,127,110
+MP_RA_0635,Rajya Sabha,Shri Subhash Barala,Haryana,,Elected MP,2024-2030,25,0
+MP_RA_0636,Rajya Sabha,Shri Subhasish Khuntia,Odisha,,Elected MP,2024-2030,6,0
+MP_RA_0637,Rajya Sabha,Shri Surendra Singh Nagar,Uttar Pradesh,,Elected MP,2022-2028,162,92
+MP_RA_0638,Rajya Sabha,Shri Tejveer Singh,Uttar Pradesh,,Elected MP,2024-30,40,39
+MP_RA_0639,Rajya Sabha,Shri V. Vijayendra Prasad,Andhra Pradesh,,Nominated MP,2022-2028,76,43
+MP_RA_0640,Rajya Sabha,Shri Vivek K. Tankha,Madhya Pradesh,,Elected MP,2022-2028,274,91
+MP_RA_0641,Rajya Sabha,Shri Yerram Venkata Subba Reddy,Andhra Pradesh,,Elected MP,2024-30,46,15
+MP_RA_0642,Rajya Sabha,Smt. Darshana Singh,Uttar Pradesh,,Elected MP,2022-2028,34,25
+MP_RA_0643,Rajya Sabha,Smt. Geeta alias Chandraprabha,Uttar Pradesh,,Elected MP,2020-2026,218,211
+MP_RA_0644,Rajya Sabha,Smt. Jaya Amitabh Bachchan,Uttar Pradesh,,Elected MP,2024-30,7,5
+MP_RA_0645,Rajya Sabha,Smt. Jebi Mather Hisham,Kerala,,Elected MP,2022-2028,43,11
+MP_RA_0646,Rajya Sabha,Smt. Laxmi Verma,Chhattisgarh,,Elected MP,2026-2032,2,0
+MP_RA_0647,Rajya Sabha,Smt. Mahua Maji,Jharkhand,,Elected MP,2022-2028,175,149
+MP_RA_0648,Rajya Sabha,Smt. Mamata Thakur,West Bengal,,Elected MP,2024-30,25,13
+MP_RA_0649,Rajya Sabha,Smt. Maya Naroliya,Madhya Pradesh,,Elected MP,2024-30,51,15
+MP_RA_0650,Rajya Sabha,Smt. Nirmala Sitharaman,Karnataka,,Elected MP,2022-2028,9,0
+MP_RA_0651,Rajya Sabha,Smt. P. T. Usha,Kerala,,Nominated MP,2022-2028,46,14
+MP_RA_0652,Rajya Sabha,Smt. Phulo Devi Netam,Chhattisgarh,,Elected MP,2026-2032,8,0
+MP_RA_0653,Rajya Sabha,Smt. Rajathi,Tamil Nadu,,Elected MP,2025-2031,10,0
+MP_RA_0654,Rajya Sabha,Smt. Ranjeet Ranjan,Chhattisgarh,,Elected MP,2022-2028,177,103
+MP_RA_0655,Rajya Sabha,Smt. Rekha Sharma,Haryana,,Elected MP,2024-2028,25,0
+MP_RA_0656,Rajya Sabha,Smt. Renuka Chowdhury,Telangana,,Elected MP,2024-2030,7,0
+MP_RA_0657,Rajya Sabha,Smt. S. Phangnon Konyak,Nagaland,,Elected MP,2022-2028,71,26
+MP_RA_0658,Rajya Sabha,Smt. Sadhna Singh,Uttar Pradesh,,Elected MP,2024-30,9,2
+MP_RA_0659,Rajya Sabha,Smt. Sagarika Ghose,West Bengal,,Elected MP,2024-2030,1,0
+MP_RA_0660,Rajya Sabha,Smt. Sangeeta Yadav,Uttar Pradesh,,Elected MP,2022-2028,24,18
+MP_RA_0661,Rajya Sabha,Smt. Seema Dwivedi,Uttar Pradesh,,Elected MP,2020-2026,182,115
+MP_RA_0662,Rajya Sabha,Smt. Sonia Gandhi,Rajasthan,,Elected MP,2024-30,71,23
+MP_RA_0663,Rajya Sabha,Smt. Sulata Deo,Odisha,,Elected MP,2022-2028,162,44
+MP_RA_0664,Rajya Sabha,Smt. Sumitra Balmik,Madhya Pradesh,,Elected MP,2022-2028,78,51

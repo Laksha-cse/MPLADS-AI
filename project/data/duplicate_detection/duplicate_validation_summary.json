@@ -1,0 +1,47 @@
+{
+  "overall_status": "PASSED",
+  "all_checks_passed": true,
+  "checks": {
+    "raw_csv_files_untouched": true,
+    "no_work_paired_with_itself": true,
+    "no_duplicate_pair_in_reverse_order": true,
+    "work_ids_trace_to_source": true,
+    "similarity_scores_within_valid_range": true,
+    "tiers_mutually_exclusive": true,
+    "zero_fabricated_fraud_labels": true,
+    "no_lifecycle_self_duplicates": true,
+    "descriptions_preserved": true,
+    "candidate_generation_stats_recorded": true
+  },
+  "audit_details": {
+    "raw_files_count": 8,
+    "self_pairs_count": 0,
+    "total_pairs_evaluated": 280974,
+    "pairs_strictly_ordered": true,
+    "duplicate_pairs_found": false,
+    "untraced_work_ids_count": 0,
+    "score_min": 20.0,
+    "score_max": 100.0,
+    "tier_distribution": {
+      "MEDIUM_SIMILARITY": 204060,
+      "CRITICAL_SIMILARITY": 43637,
+      "HIGH_SIMILARITY": 16735,
+      "LOW_SIMILARITY": 16542
+    },
+    "forbidden_terms_found": [],
+    "candidate_generation_stats": {
+      "pass_1_exact_matches": 92272,
+      "pass_2_intra_district_near_exact": 175686,
+      "pass_3_intra_state_category": 12321,
+      "pass_4_same_mp": 695,
+      "total_unique_candidate_pairs": 280974,
+      "execution_time_seconds": {
+        "pass_1": 2.33,
+        "pass_2": 0.81,
+        "pass_3": 0.61,
+        "pass_4": 0.34,
+        "total": 4.97
+      }
+    }
+  }
+}

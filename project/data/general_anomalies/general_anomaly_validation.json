@@ -1,0 +1,50 @@
+{
+  "overall_status": "PASSED",
+  "all_checks_passed": true,
+  "checks": {
+    "raw_csv_files_untouched": true,
+    "all_work_ids_trace_to_source": true,
+    "no_duplicate_work_rows": true,
+    "no_negative_amounts_introduced": true,
+    "missing_values_not_converted_to_zero": true,
+    "peer_groups_respect_minimum_size": true,
+    "fallback_peer_logic_documented": true,
+    "anomaly_tiers_mutually_exclusive": true,
+    "no_fraud_labels_fabricated": true,
+    "no_impossible_dates_introduced": true,
+    "leakage_controls_and_tagging_present": true,
+    "counts_reconcile_with_master": true,
+    "previous_phase_outputs_intact": true
+  },
+  "audit_details": {
+    "raw_files_count": 8,
+    "untraced_work_ids_count": 0,
+    "total_rows": 25041,
+    "unique_works": 25041,
+    "negative_amounts_count": 0,
+    "unsanctioned_preserved_nan_count": 15041,
+    "peer_groups_evaluated_count": 206,
+    "fallback_levels_observed": {
+      "NOT_APPLICABLE": 15041,
+      "DISTRICT_CATEGORY": 9077,
+      "STATE_CATEGORY": 857,
+      "NATIONAL_CATEGORY": 65,
+      "GLOBAL": 1
+    },
+    "tier_distribution": {
+      "STANDARD_PATTERN": 11758,
+      "LOW_ANOMALY_REVIEW": 5856,
+      "MEDIUM_ANOMALY_REVIEW": 4723,
+      "HIGH_ANOMALY_REVIEW": 2692,
+      "CRITICAL_ANOMALY_REVIEW": 12
+    },
+    "forbidden_terms_found": [],
+    "impossible_dates_count": 0,
+    "leakage_tier_distribution": {
+      "TIER_1_PROPOSAL": 10240,
+      "TIER_2_SANCTION": 8566,
+      "TIER_4_COMPLETION": 4257,
+      "TIER_3_EXECUTION": 1978
+    }
+  }
+}

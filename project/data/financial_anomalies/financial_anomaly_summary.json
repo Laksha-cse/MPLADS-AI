@@ -1,0 +1,112 @@
+{
+  "pipeline_version": "Phase 3C Financial Anomaly Analytics v1.0",
+  "snapshot_reference_date": "2026-08-27",
+  "census_metrics": {
+    "total_works": 25041,
+    "works_with_sanction_amount": 10000,
+    "works_with_observed_expenditures": 10145,
+    "works_with_both_sanction_and_expenditure": 275,
+    "works_with_completion_disbursement": 8992,
+    "total_expenditure_transactions": 15000
+  },
+  "cost_overrun_verification": {
+    "cost_overrun_cases_found": 0,
+    "statement": "No observed expenditure-over-sanction cases were found in the available snapshot.",
+    "rule_explanation": "Central MPLADS financial rules bar disbursements in excess of administrative sanction without a formal revised sanction entry."
+  },
+  "micro_amount_verification": {
+    "micro_transactions_count": 4,
+    "micro_transaction_amounts": [
+      1.0,
+      58.0,
+      60.0,
+      77.0
+    ],
+    "micro_works_count": 3,
+    "analytical_interpretation": "Represent nominal test entries, administrative adjustments, or portal reconciliation entries requiring human review."
+  },
+  "sanction_utilization_distribution": {
+    "NO_EXPENDITURE_TRACKED": 24766,
+    "NEAR_FULL_UTILIZATION": 138,
+    "MODERATE_UTILIZATION": 72,
+    "VERY_LOW_UTILIZATION": 40,
+    "HIGH_UTILIZATION": 25
+  },
+  "progress_mismatch_census": {
+    "works_flagged": 137,
+    "criterion": "Work currently in-progress with observed expenditure >= 80% of sanction amount."
+  },
+  "transaction_patterns": {
+    "same_day_tranche_vouchers": 4447,
+    "rapid_interval_vouchers_lte_7d": 3764,
+    "prolonged_interval_vouchers_gte_180d": 108,
+    "large_vouchers_p95": 751,
+    "extreme_vouchers_p99": 150,
+    "round_lump_sum_vouchers": 2125,
+    "dominant_tranche_vouchers": 230,
+    "stale_inprogress_payments": 376
+  },
+  "vendor_procurement_concentration": {
+    "districts_analyzed": 689,
+    "districts_with_adequate_sample": 342,
+    "districts_highly_concentrated_hhi_2500": 95,
+    "districts_extremely_concentrated_hhi_5000": 33,
+    "transactions_with_high_vendor_share": 2154,
+    "transactions_with_extreme_vendor_share": 1016,
+    "idas_analyzed": 682
+  },
+  "machine_learning_evaluation": {
+    "contamination_rate": 0.02,
+    "random_state": 42,
+    "features_used": [
+      "log10_disbursed_amount",
+      "total_work_transactions",
+      "days_since_prev_expenditure",
+      "vendor_district_share"
+    ],
+    "flagged_transactions_count": 299,
+    "driver_breakdown": {
+      "PROLONGED_INTERVAL_GAP": 66,
+      "EXTREME_VENDOR_MARKET_SHARE": 41,
+      "HIGH_VENDOR_MARKET_SHARE": 38,
+      "MULTI_DIMENSIONAL_GEOMETRIC_OUTLIER": 33,
+      "EXTREME_PROJECT_MULTIPLICITY; SAME_DAY_MULTI_BURST": 21,
+      "EXTREME_VOUCHER_AMOUNT_P99; EXTREME_VENDOR_MARKET_SHARE": 20,
+      "EXTREME_VOUCHER_AMOUNT_P99; EXTREME_VENDOR_MARKET_SHARE; SAME_DAY_MULTI_BURST": 11,
+      "EXTREME_VOUCHER_AMOUNT_P99; HIGH_VENDOR_MARKET_SHARE": 10,
+      "SAME_DAY_MULTI_BURST": 9,
+      "HIGH_VENDOR_MARKET_SHARE; PROLONGED_INTERVAL_GAP": 9,
+      "LARGE_VOUCHER_AMOUNT_P95": 7,
+      "EXTREME_PROJECT_MULTIPLICITY": 7,
+      "LARGE_VOUCHER_AMOUNT_P95; PROLONGED_INTERVAL_GAP": 6,
+      "EXTREME_VOUCHER_AMOUNT_P99": 5,
+      "LARGE_VOUCHER_AMOUNT_P95; HIGH_VENDOR_MARKET_SHARE": 4,
+      "LARGE_VOUCHER_AMOUNT_P95; EXTREME_VENDOR_MARKET_SHARE": 2,
+      "MICRO_AMOUNT_VOUCHER; EXTREME_PROJECT_MULTIPLICITY; SAME_DAY_MULTI_BURST": 1,
+      "EXTREME_VENDOR_MARKET_SHARE; PROLONGED_INTERVAL_GAP": 1,
+      "EXTREME_PROJECT_MULTIPLICITY; PROLONGED_INTERVAL_GAP": 1,
+      "EXTREME_VOUCHER_AMOUNT_P99; SAME_DAY_MULTI_BURST": 1,
+      "EXTREME_VOUCHER_AMOUNT_P99; HIGH_VENDOR_MARKET_SHARE; SAME_DAY_MULTI_BURST": 1,
+      "LARGE_VOUCHER_AMOUNT_P95; EXTREME_PROJECT_MULTIPLICITY": 1,
+      "HIGH_VENDOR_MARKET_SHARE; SAME_DAY_MULTI_BURST": 1,
+      "EXTREME_VENDOR_MARKET_SHARE; SAME_DAY_MULTI_BURST": 1,
+      "PROLONGED_INTERVAL_GAP; SAME_DAY_MULTI_BURST": 1,
+      "LARGE_VOUCHER_AMOUNT_P95; HIGH_VENDOR_MARKET_SHARE; PROLONGED_INTERVAL_GAP": 1
+    }
+  },
+  "triage_summary": {
+    "works_triage": {
+      "STANDARD_FINANCIALS": 20900,
+      "LOW_FINANCIAL_REVIEW": 3721,
+      "MEDIUM_FINANCIAL_REVIEW": 400,
+      "HIGH_FINANCIAL_REVIEW": 20
+    },
+    "transactions_triage": {
+      "STANDARD_FINANCIALS": 7116,
+      "LOW_FINANCIAL_REVIEW": 3960,
+      "MEDIUM_FINANCIAL_REVIEW": 3872,
+      "HIGH_FINANCIAL_REVIEW": 43,
+      "CRITICAL_FINANCIAL_REVIEW": 9
+    }
+  }
+}

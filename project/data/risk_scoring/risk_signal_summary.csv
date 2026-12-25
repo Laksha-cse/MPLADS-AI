@@ -1,0 +1,5 @@
+signal_family,source_phase,base_weight,observable_works,observable_pct,mean_normalized_score,high_strength_cases,primary_driver_count
+LIFECYCLE_DELAY,Phase 3B,0.25,12062,48.17,44.09,4941,4562
+FINANCIAL_TRANSACTION,Phase 3C,0.3,19870,79.35,5.65,266,2883
+SIMILAR_WORK,Phase 3D,0.2,15216,60.76,40.92,7624,7138
+GENERAL_OPERATIONAL,Phase 3E,0.25,25041,100.0,16.14,2704,3118

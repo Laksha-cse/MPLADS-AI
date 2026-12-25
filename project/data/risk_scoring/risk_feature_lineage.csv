@@ -1,0 +1,16 @@
+signal_family,source_phase,source_feature,source_file,lifecycle_availability,is_retrospective_signal,can_use_before_sanction,can_use_during_execution,requires_completion_data,description
+LIFECYCLE_DELAY,Phase 3B,delay_triage_priority,delay_work_analysis.csv,SANCTION_TO_COMPLETION,0,1,1,0,Composite delay priority based on recommendation-to-sanction delay and Kaplan-Meier peer stagnation.
+LIFECYCLE_DELAY,Phase 3B,is_sanction_administrative_bottleneck,delay_work_analysis.csv,SANCTION,0,0,1,0,Flags proposals taking > 180 days to sanction and exceeding peer p95 duration.
+LIFECYCLE_DELAY,Phase 3B,active_stagnation_tier,delay_work_analysis.csv,EXECUTION,1,0,1,0,Right-censored active duration benchmarked against completed peer duration percentiles.
+LIFECYCLE_DELAY,Phase 3B,is_completion_duration_outlier,delay_work_analysis.csv,COMPLETION,1,0,0,1,Flags completed projects with sanction-to-completion duration exceeding peer p95.
+FINANCIAL_TRANSACTION,Phase 3C,work_financial_anomaly_score,financial_work_analysis.csv,EXECUTION,1,0,1,0,"Validated financial score combining expenditure cadence, micro-transactions, and vendor concentration."
+FINANCIAL_TRANSACTION,Phase 3C,expenditure_to_progress_mismatch_flag,financial_work_analysis.csv,EXECUTION,1,0,1,0,Flags works with > 90% expenditure disbursement while physical progress is stalled or not started.
+FINANCIAL_TRANSACTION,Phase 3C,is_sanction_peer_outlier_p95,financial_work_analysis.csv,SANCTION,0,0,1,0,Flags sanction amounts exceeding the 95th percentile within District x Category peer groups.
+FINANCIAL_TRANSACTION,Phase 3C,has_rapid_tranche,financial_work_analysis.csv,EXECUTION,1,0,1,0,Flags multiple expenditure vouchers disbursed within <= 3 calendar days.
+SIMILAR_WORK,Phase 3D,has_likely_same_physical,similar_work_pairs.csv,PROPOSAL_AND_SANCTION,0,1,1,0,"Candidate classified as potentially sharing the same physical location, asset, and scope."
+SIMILAR_WORK,Phase 3D,highest_similarity_tier,similar_work_pairs.csv,PROPOSAL_AND_SANCTION,0,1,1,0,"Highest textual and contextual similarity tier (Critical, High, Medium, Low) across candidate pairs."
+SIMILAR_WORK,Phase 3D,has_legitimate_repeated_type,similar_work_pairs.csv,PROPOSAL_AND_SANCTION,0,1,1,0,Distinguishes high textual similarity arising from standard repeated batch assets (e.g. solar lights).
+GENERAL_OPERATIONAL,Phase 3E,general_anomaly_score,general_anomalies_work.csv,MULTIPLE_STAGES,0,1,1,0,"Multi-attribute additive anomaly score combining bursts, caps, dominance, and data quality."
+GENERAL_OPERATIONAL,Phase 3E,is_same_day_sanc_burst,general_anomalies_work.csv,SANCTION,0,0,1,0,Implementing Authority issued >= 20 administrative sanctions on the same calendar date.
+GENERAL_OPERATIONAL,Phase 3E,is_threshold_adjacent_sanction,general_anomalies_work.csv,SANCTION,0,0,1,0,"Sanctioned amount falls within 5% below standard tender approval ceilings (₹10L, ₹25L, ₹50L)."
+GENERAL_OPERATIONAL,Phase 3E,is_completed_without_date,general_anomalies_work.csv,COMPLETION,1,0,0,1,Completed status recorded in portal ledger but completion date field is null.

@@ -1,0 +1,659 @@
+{
+  "summary_counts": {
+    "total_raw_rows": 45008,
+    "total_footers_removed": 8,
+    "total_cleaned_active_rows": 45000,
+    "table_row_counts": {
+      "works_recommended": 11000,
+      "works_sanctioned": 10000,
+      "works_completed": 9000,
+      "expenditures": 15000,
+      "works_master": 25041,
+      "dim_parliament_member": 664,
+      "dim_district_ida": 775,
+      "dim_vendor": 7555
+    }
+  },
+  "duplicates": {
+    "works_master": 0,
+    "works_recommended": 0,
+    "works_sanctioned": 0,
+    "works_completed": 0,
+    "expenditures": 0,
+    "dim_parliament_member": 0,
+    "dim_district_ida": 0,
+    "dim_vendor": 0
+  },
+  "missing_values": {
+    "works_master": {
+      "work_id": {
+        "null_count": 181,
+        "null_pct": 0.72
+      },
+      "surrogate_work_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_id_status": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_tenure": {
+        "null_count": 13983,
+        "null_pct": 55.84
+      },
+      "constituency": {
+        "null_count": 11058,
+        "null_pct": 44.16
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_category": {
+        "null_count": 9784,
+        "null_pct": 39.07
+      },
+      "work_title": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_description": {
+        "null_count": 9825,
+        "null_pct": 39.24
+      },
+      "recommended_date": {
+        "null_count": 12979,
+        "null_pct": 51.83
+      },
+      "sanction_date": {
+        "null_count": 13160,
+        "null_pct": 52.55
+      },
+      "completion_date": {
+        "null_count": 16041,
+        "null_pct": 64.06
+      },
+      "recommended_amount": {
+        "null_count": 14041,
+        "null_pct": 56.07
+      },
+      "sanction_amount": {
+        "null_count": 15041,
+        "null_pct": 60.07
+      },
+      "disbursed_at_completion": {
+        "null_count": 16049,
+        "null_pct": 64.09
+      },
+      "current_work_status": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "is_recommended": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "is_sanctioned": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "is_completed": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "has_expenditure": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "current_lifecycle_stage": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "days_to_sanction": {
+        "null_count": 13160,
+        "null_pct": 52.55
+      },
+      "days_to_completion": {
+        "null_count": 19243,
+        "null_pct": 76.85
+      },
+      "total_expenditure_disbursed": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "expenditure_transaction_count": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "primary_vendor": {
+        "null_count": 14896,
+        "null_pct": 59.49
+      },
+      "source_datasets": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "works_recommended": {
+      "rec_record_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_id": {
+        "null_count": 181,
+        "null_pct": 1.65
+      },
+      "work_id_status": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "surrogate_work_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_tenure": {
+        "null_count": 7000,
+        "null_pct": 63.64
+      },
+      "constituency": {
+        "null_count": 4000,
+        "null_pct": 36.36
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_category": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_title": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_description": {
+        "null_count": 38,
+        "null_pct": 0.35
+      },
+      "recommended_date": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "sanction_date": {
+        "null_count": 181,
+        "null_pct": 1.65
+      },
+      "recommended_amount": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_dataset": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_row_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "works_sanctioned": {
+      "sanc_record_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_tenure": {
+        "null_count": 5000,
+        "null_pct": 50.0
+      },
+      "constituency": {
+        "null_count": 5000,
+        "null_pct": 50.0
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_category": {
+        "null_count": 7,
+        "null_pct": 0.07
+      },
+      "work_title": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_description": {
+        "null_count": 16,
+        "null_pct": 0.16
+      },
+      "recommended_date": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "sanction_date": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "sanction_amount": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_status": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "days_to_sanction": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_dataset": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_row_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "works_completed": {
+      "comp_record_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_tenure": {
+        "null_count": 3000,
+        "null_pct": 33.33
+      },
+      "constituency": {
+        "null_count": 6000,
+        "null_pct": 66.67
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_category": {
+        "null_count": 5,
+        "null_pct": 0.06
+      },
+      "work_title": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_description": {
+        "null_count": 11,
+        "null_pct": 0.12
+      },
+      "completion_date": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "amount_disbursed": {
+        "null_count": 8,
+        "null_pct": 0.09
+      },
+      "has_image_recorded": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_dataset": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_row_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "expenditures": {
+      "expenditure_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_tenure": {
+        "null_count": 8000,
+        "null_pct": 53.33
+      },
+      "constituency": {
+        "null_count": 7000,
+        "null_pct": 46.67
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "work_title": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "expenditure_date": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "vendor_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "payment_status": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "fund_disbursed_amount": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_dataset": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "source_row_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "dim_parliament_member": {
+      "mp_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "chamber": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "mp_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "constituency": {
+        "null_count": 166,
+        "null_pct": 25.0
+      },
+      "membership_type": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "tenure_bracket": {
+        "null_count": 498,
+        "null_pct": 75.0
+      },
+      "total_works": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "completed_works": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "dim_district_ida": {
+      "ida_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "authority_designation": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "raw_ida": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "total_works": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    },
+    "dim_vendor": {
+      "vendor_id": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "vendor_name": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "primary_state": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "primary_district": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "total_disbursed_amount": {
+        "null_count": 0,
+        "null_pct": 0.0
+      },
+      "transaction_count": {
+        "null_count": 0,
+        "null_pct": 0.0
+      }
+    }
+  },
+  "work_id_stats": {
+    "overall_summary": {
+      "total_active_records": 45000,
+      "formal_work_ids_extracted": 44819,
+      "formal_work_ids_pct": 99.6,
+      "unsanctioned_proposals_surrogate_assigned": 181,
+      "unsanctioned_proposals_pct": 0.4,
+      "extraction_failures": 0,
+      "total_records_accounted_for": 45000
+    },
+    "works_recommended": {
+      "total_rows": 11000,
+      "formal_work_ids_extracted": 10819,
+      "unique_formal_work_ids": 10819,
+      "unsanctioned_proposals_surrogate_assigned": 181,
+      "extraction_failed": 0
+    },
+    "works_sanctioned": {
+      "total_rows": 10000,
+      "formal_work_ids_extracted": 10000,
+      "unique_formal_work_ids": 10000,
+      "unsanctioned_proposals": 0,
+      "extraction_failed": 0
+    },
+    "works_completed": {
+      "total_rows": 9000,
+      "formal_work_ids_extracted": 9000,
+      "unique_formal_work_ids": 9000,
+      "unsanctioned_proposals": 0,
+      "extraction_failed": 0
+    },
+    "expenditures": {
+      "total_rows": 15000,
+      "formal_work_ids_extracted": 15000,
+      "unique_formal_work_ids": 10145,
+      "unsanctioned_proposals": 0,
+      "extraction_failed": 0
+    },
+    "works_master": {
+      "total_master_records": 25041,
+      "unique_formal_work_ids": 24860,
+      "unsanctioned_surrogate_records": 181,
+      "total_unique_projects": 25041
+    }
+  },
+  "lifecycle_joins": {
+    "recommended_vs_sanctioned": {
+      "recommended_unique_formal_ids": 10819,
+      "sanctioned_unique_formal_ids": 10000,
+      "intersection_count": 8938,
+      "sanctioned_match_pct": 89.38,
+      "unmatched_recommended_pending_sanction": 2062,
+      "unmatched_sanctioned_without_recommendation": 1062
+    },
+    "sanctioned_vs_completed": {
+      "sanctioned_unique_formal_ids": 10000,
+      "completed_unique_formal_ids": 9000,
+      "intersection_count": 5203,
+      "sanctioned_completed_pct": 52.03,
+      "unmatched_sanctioned_ongoing": 4797,
+      "unmatched_completed_prior_cohorts": 3797
+    },
+    "works_vs_expenditures": {
+      "lifecycle_works_unique_formal_ids": 15083,
+      "expenditure_unique_formal_ids": 10145,
+      "intersection_count": 368,
+      "expenditure_works_without_lifecycle_row": 9777,
+      "lifecycle_works_without_expenditure_in_cohort": 14715,
+      "explanation": "Expenditure CSVs capture FY 2025-2027 transactions, while Completed LS is 100% FY 2024-2025 works."
+    }
+  },
+  "expenditure_distribution": {
+    "total_expenditure_records": 15000,
+    "total_unique_works_with_expenditure": 10145,
+    "min_transactions_per_work": 1,
+    "max_transactions_per_work": 52,
+    "mean_transactions_per_work": 1.48,
+    "median_transactions_per_work": 1.0,
+    "works_with_1_transaction": 8691,
+    "works_with_2_to_5_transactions": 1164,
+    "works_with_6_plus_transactions": 290
+  }
+}
